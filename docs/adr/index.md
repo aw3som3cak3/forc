@@ -1,0 +1,27 @@
+# ADR-index — FORC Kaxås
+
+Alla arkitektoniska beslut för Kaxås Flyg- och Robotcenter. Beslut tas aldrig bort; vill vi ändra ett skriver vi en ny ADR som ersätter den gamla.
+
+Se även [Arkitekturprinciper](principles.md) (P1–P7) som ADR:erna refererar till.
+
+## Kategorier
+
+| Symbol | Kategori |
+|--------|----------|
+| 🏔️ | Vision & Värderingar |
+| ⚙️ | Teknik & Verksamhet |
+| 🏠 | Lokal & Infrastruktur |
+| 👥 | Organisation & Pedagogik |
+| 🌍 | Samverkan & Nätverk |
+
+## Beslut
+
+| Nr | Titel | Status | Kategori | Principer | Datum |
+|----|-------|--------|----------|-----------|-------|
+| [ADR-0001](0001-vision-och-identitet.md) | Vision och identitet | Accepted | 🏔️ | P3, P4, P6 | 2026-11-29 |
+| [ADR-0002](0002-verksamhetsspar.md) | Verksamhetsspår | Accepted | ⚙️ | P1, P2, P5, P7 | 2026-11-29 |
+| [ADR-0003](0003-event-och-aktivitetsformat.md) | Event- och aktivitetsformat | Accepted | ⚙️ | P1, P2, P4, P8 | 2026-11-29 |
+| [ADR-0004](0004-pedagogisk-modell.md) | Pedagogisk modell — kompetensmatris | Accepted | 👥 | P2, P5, P7 | 2026-11-29 |
+| [ADR-0005](0005-tillvaxtmodell.md) | Tillväxtmodell och investeringsstrategi | Accepted | 👥 | P5, P6, P9 | 2026-11-29 |
+| [ADR-0006](0006-anstallningsfilosofi.md) | Anställningsfilosofi | Accepted | 👥 | P4, P6, P9 | 2026-11-29 |
+| [ADR-0007](0007-pipeline-partnerskap.md) | Pipeline-partnerskap med industrin | Proposed | 🌍 | P3, P7, P9 | 2026-11-29 |
