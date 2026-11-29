@@ -3,7 +3,7 @@
 - **Status:** Accepted
 - **Datum:** 2026-11-29
 - **Kategori:** 🏔️ Vision & Värderingar
-- **Principer:** P3, P4, P6
+- **Principer:** P3, P4, P6, P10
 - **Beror på:** —
 
 ## Kontext
@@ -25,6 +25,8 @@ Med den här farten är det rätt tid att formulera vad FORC vill vara på lång
 
 5. Ambitionsnivån är internationell: FLL-lag som tävlar på världsnivå, globala maker-communities (Flite Test), och Kaxås som en destination dit andra åker.
 
+6. **Tekniskt självförtroende** är ett explicit mål för FORC — inte bara teknisk kompetens. FORC syftar aktivt till att ge teknisk självidentitet till barn som annars inte skulle forma den: flickor, barn från icke-akademikerfamiljer, barn i en avfolkningsby som inte sett sig ha en naturlig väg in i tekniken.
+
 ## Motivering
 
 Den befintliga etiketten "STEAM-klubb" skaver av tre skäl: (1) vi gör inte allt inom STEAM, (2) "STEAM" signalerar pedagogik snarare än passion, (3) det beskriver en metod, inte en identitet. "Robotikklubb" är för smalt och exkluderar flyg­dimensionen och bredden i verksamheten.
@@ -37,6 +39,7 @@ Valet att vara ett center snarare än en klubb är avgörande för hållbarheten
 
 **Positiva:**
 - Tydlig, stark identitet som är lätt att kommunicera utåt.
+- Tekniskt självförtroende som explicit mål gör FORC:s värde tydligare mot skola, kommunen och finansiärer.
 - Skapar utrymme för cowork och vuxna projekt som naturlig del av centret.
 - Positionerar Kaxås som en tillgång, vilket stärker byns självkänsla och kan motverka avfolkning.
 - Ger ett riktmärke för beslut: *"Är detta världsklass? Är detta ett center?"*

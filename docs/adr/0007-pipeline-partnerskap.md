@@ -3,14 +3,16 @@
 - **Status:** Proposed
 - **Datum:** 2026-11-29
 - **Kategori:** 🌍 Samverkan & Nätverk
-- **Principer:** P3, P7, P9
+- **Principer:** P3, P7, P9, P10
 - **Beror på:** ADR-0001, ADR-0004, ADR-0006
 
 ## Kontext
 
 Det finns ett strukturellt gap i talentpipelinen för tekniska roller som kombinerar kodning och praktiskt hands-on arbete — operatörer, automationstekniker, inbyggda system, industriell IoT. Dessa roller är svårfyllda inte för att de är ovanliga utan för att utbildningssystemet når in för sent: gymnasium, KY och universitet möter unga vid 16+ när grundidentiteten redan är formad.
 
-FORC möter barn vid 10–12. Det är här grundidentiteten formas: *"Jag är någon som kodar OCH bygger saker."* Den identiteten kan inte skapas i ett klassrum — den formas när du programmerar en sensor som styr en fläkt i ett hus du faktiskt sitter i.
+FORC möter barn redan i F-klass — 6 år — innan identiteten "detta är inte för mig" har formats. I mellanstadiet har barn från icke-akademikerhemm och flickor ofta redan stängt den dörren, baserat på verkliga erfarenheter från FORC:s verksamhet. Det är inte ett faktum om förmåga — det är en berättelse barnet berättar om sig självt.
+
+FORC:s uppgift är att skriva en annan berättelse, tidigt. *"Jag är någon som kodar OCH bygger saker."* Den identiteten kan inte skapas i ett klassrum — den formas när du programmerar en sensor som styr en fläkt i ett hus du faktiskt sitter i.
 
 ## Beslut
 

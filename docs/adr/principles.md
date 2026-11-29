@@ -146,3 +146,20 @@ Utrustning köpt på hopp snarare än dokumenterat behov riskerar att bli en sku
 - Kompetensmatrisens "Vad vi saknar"-celler är inte önskelistor — de är investeringsunderlag när de är tillräckligt fyllda.
 - Vertikaler byggs steg för steg: foam board innan laserskärare, 3D-skrivare igång och välanvänd innan laserskärare köps.
 - Det är ok att ha en tydlig målbild utan att agera på den ännu.
+
+---
+
+## P10 — Fönstret stängs tidigt
+
+**Statement:**
+Teknisk självidentitet formas tidigt och är svår att återskapa. FORC syftar aktivt till att ge tekniskt självförtroende till barn som annars inte skulle få det — framför allt i F-klass, där inga sådana barriärer ännu finns.
+
+**Rationale:**
+Barn i mellanstadiet från icke-akademikerhemm och flickor har ofta redan bildat identiteten "detta är inte för mig" — baserat på verkliga erfarenheter från FORC:s verksamhet. Det är inte ett faktum om förmåga, det är en berättelse barnet berättar om sig självt. Teknikförmåga räcker inte om självbilden blockerar vägen in. FORC kan skriva en annan berättelse, men fönstret är smalt: i F-klass har inget barn ännu bestämt sig.
+
+**Implications:**
+- F-klass är prioriterad ingångspunkt — inte bara en välkommen åldersgräns utan ett aktivt val.
+- Aktiviteter frames aldrig som akademiska, abstrakta eller "svåra". Alltid: *bygg något, se det röra sig, känn att du lyckades.*
+- Kopplingen till verkliga jobb görs synlig och konkret tidigt — särskilt för barn vars föräldrar inte har den världen (se ADR-0007).
+- Framgång mäts lika mycket i tekniskt självförtroende som i teknisk prestation.
+- Genus är en aktiv designdimension: vi väljer aktiviteter, format och framing som inte signalerar att detta är "för pojkar" eller "för akademiker".

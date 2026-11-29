@@ -3,7 +3,7 @@
 - **Status:** Accepted
 - **Datum:** 2026-11-29
 - **Kategori:** 👥 Organisation & Pedagogik
-- **Principer:** P2, P5, P7
+- **Principer:** P2, P5, P7, P10
 - **Beror på:** ADR-0001, ADR-0002
 
 ## Kontext
@@ -38,6 +38,8 @@ Programmering hör till tillverkningslagret — inte grundlagret — för att de
 Textil är med i tillverkningslagret som det enda mjuka materialet. Det öppnar en inträdesport för barn som inte känner sig hemma med lödkolv och skalpell, introducerar andra verktyg och processer, och möjliggör kostymer och karnevalsestetik för tävlingar — spektakel inifrån (P8) på teamnivå.
 
 Matrisen är också en *kommunikationsartefakt* mot finansiärer, skolan och föräldrar: den visar att FORC stärker svenska, engelska och matematik — inte trots att vi bygger robotar och flyger plan, utan *genom* att vi gör det.
+
+Matrisen har också en osynlig dimension som inte syns i cellerna: **tekniskt självförtroende**. En cell som "är grön" hos ett barn som inte trodde de kunde detta är värd mer än samma cell hos ett barn som alltid sett sig som teknisk. Ledaren ser båda.
 
 ## Konsekvenser
 
