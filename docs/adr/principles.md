@@ -20,19 +20,19 @@ Barn känner direkt om en aktivitet är genuint spännande eller om vuxna "gör 
 
 ---
 
-## P2 — Kompositprojekt
+## P2 — Robotik och flyg som kärna
 
 **Statement:**
-Vi arbetar med projekt som sträcker sig över flera discipliner och som resulterar i något som finns och fungerar i världen. Till skillnad från skolan — där matematik, slöjd och biologi är separata ämnen — är de hos oss delar av samma projekt.
+Robotik och flyg är FORC:s kärndiscipliner. Andra aktiviteter och projekt är välkomna när de bygger förmåga som leder tillbaka till robotik och flyg.
 
 **Rationale:**
-En robot som kämpar kräver mekanik, programmering, strategi och material­kunskap i ett enda projekt. Ett terrarium som reglerar sin miljö kräver biologi, elektronik, kod och design. Det är inte rotation mellan ämnen — det är integration. Kompositprojektet är det som gör FORC begripligt inifrån: *"Vad gör ni?"* — *"Vi bygger saker som fungerar."* Rörelse och fysisk interaktion är det vanliga resultatet — en fläkt som svarar på temperatur rör sig lika sant som ett plan — men det är integrationen som är principen, inte rörelsen i sig.
+Namnet säger det: Flyg- och Robotcenter. Det är inte en slump — det är ett val. Robotik och flyg är konkreta, fysiska, tävlingsbara och synliga. De kräver mekanik, elektronik, kod och strategi i ett. De rör sig och det syns. Andra aktiviteter — spelprogrammering, terrarium, smarta system — är inte avvikelser från principen, de är träningsmark: Scratch i ett game jam ger programmeringsförmåga för att styra roboten; elektronik i terrariet ger sensor-förståelse för drönaren. Principen är inte att allt måste flyga eller kämpa — principen är att allt pekar mot robotik och flyg.
 
 **Implications:**
-- Projekt utvärderas mot frågan: *"Sträcker det sig över mer än ett ämne, och resulterar det i något som faktiskt fungerar?"*
-- Presentationer, rapporter och kalkylark är stödfunktioner — inte kärnverksamhet.
-- Lokalen utformas för att kompositprojekt kan pågå: testyta, byggyta och social yta i samma rum.
-- Disciplin-silning undviks aktivt: "nu gör vi kod" är aldrig hela projektbeskrivningen.
+- Nya aktiviteter utvärderas mot frågan: *"Bygger det förmåga som används i robotik eller flyg, eller är det ett eget spår utan koppling?"*
+- Kompetensmatrisen (ADR-0004) har robotik och flyg som kolumner — inte för att de råkade vara första spåren, utan för att de är destinationen.
+- Game jam, terrarium och smarta hus är ok och välkomna — men de förklaras som träning, inte som egna mål jämställda med kärnspåren.
+- Nya teman och partnerspår (ADR-0007) välkomstas när de stärker kärnan — inte som alternativ till den.
 
 ---
 
