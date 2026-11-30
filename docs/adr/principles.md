@@ -20,19 +20,19 @@ Barn känner direkt om en aktivitet är genuint spännande eller om vuxna "gör 
 
 ---
 
-## P2 — Rörelse som medium
+## P2 — Kompositprojekt
 
 **Statement:**
-Allt vi bygger, designar och tävlar med ska röra sig — flyga, kämpa, utforska.
+Vi arbetar med projekt som sträcker sig över flera discipliner och som resulterar i något som finns och fungerar i världen. Till skillnad från skolan — där matematik, slöjd och biologi är separata ämnen — är de hos oss delar av samma projekt.
 
 **Rationale:**
-Rörelse ger omedelbar, konkret återkoppling. En robot som kör fel, ett plan som kraschar — det är inte misslyckande, det är data. Rörelse skapar spektakel, och spektakel skapar engagemang och stolthet. Det är också det som gör FORC begrep­ligt utifrån: *"Vad gör ni?"* — *"Vi bygger saker som flyger och fajtas."*
+En robot som kämpar kräver mekanik, programmering, strategi och material­kunskap i ett enda projekt. Ett terrarium som reglerar sin miljö kräver biologi, elektronik, kod och design. Det är inte rotation mellan ämnen — det är integration. Kompositprojektet är det som gör FORC begripligt inifrån: *"Vad gör ni?"* — *"Vi bygger saker som fungerar."* Rörelse och fysisk interaktion är det vanliga resultatet — en fläkt som svarar på temperatur rör sig lika sant som ett plan — men det är integrationen som är principen, inte rörelsen i sig.
 
 **Implications:**
-- Projekt utan rörlig komponent hör hemma i andra sammanhang.
-- Lokalen utformas för rörelse — fri sikt, säkerhetsmarginaler, testbanor och flygyta.
-- Verksamheten utvärderas mot frågan: *"Rörde det sig?"*
-- Stillastående produkter (appar, hemsidor, presentationer) är stödfunktioner, inte kärnverksamhet.
+- Projekt utvärderas mot frågan: *"Sträcker det sig över mer än ett ämne, och resulterar det i något som faktiskt fungerar?"*
+- Presentationer, rapporter och kalkylark är stödfunktioner — inte kärnverksamhet.
+- Lokalen utformas för att kompositprojekt kan pågå: testyta, byggyta och social yta i samma rum.
+- Disciplin-silning undviks aktivt: "nu gör vi kod" är aldrig hela projektbeskrivningen.
 
 ---
 
