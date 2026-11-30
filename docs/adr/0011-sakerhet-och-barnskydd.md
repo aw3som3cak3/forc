@@ -26,7 +26,14 @@ Rutinen dokumenteras i FORC:s SOP-system (ADR-0010) och är ett krav från dag e
 
 **Nuläge (dokumenterad övergångsrisk):** FORC drivs idag av en person. Det gör att tvåvuxenregeln i strikt mening inte kan uppfyllas konsekvent. Detta är en av flera risker som har samma rot: nyckelpersonsberoendet. Samma beroende skapar säkerhetsrisken, kontinuitetssrisken (vad händer om Erik är sjuk?) och skalbarhetsbegränsningen (verksamheten kan inte växa utan fler vuxna).
 
-**Övergångsregel tills cowork är etablerat och projekt bemannat:** Minst en ytterligare vuxen ska finnas *i byggnaden* — en förälder som väntar, en cowork-deltagare, en volontär. De är inte formellt ansvariga men de är inte heller frånvarande. Erik ensam i låst lokal med barn utan annan vuxen i byggnaden är inte acceptabelt.
+**Övergångsregel tills projekt är bemannat:** FORC är i en by med 300 invånare. Det går inte att garantera en ytterligare vuxen i byggnaden vid varje tillfälle — det vore en regel på papper utan verklighetsförankring. Den faktiska mitigeringen i nuläget:
+
+- Föräldrar är personligen bekanta med Erik och informerade om upplägget
+- Föräldrar är nåbara — typiskt 2–5 minuters avstånd
+- Nödkontakter är kända och postade i lokalen
+- De farligaste momenten (LiPo-laddning under pågående aktivitet, combat med publik) genomförs inte vid ensamarbete om det kan undvikas
+
+Detta är en öppen, dokumenterad risk. Den accepteras inte som permanent lösning — den accepteras som nuläge i väntan på att projektet löser den strukturellt.
 
 **Konsekvens för projektet:** Det första anställningsprojektet bör finansiera *två* ungdomar, inte en. En ensam ungdom i verksamheten är samma problem som idag — de kan vara sjuka, sluta, och de bör inte ensamma ha ansvar för barn. Två ger redundans och uppfyller normen. Argumentet är starkt i bidragsansökningar: "Vi behöver täckning för två för att en ensam är precis det vi försöker lösa."
 
