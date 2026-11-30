@@ -10,6 +10,8 @@
 
 FORC arbetar med minderåriga och med utrustning som medför verkliga risker: LiPo-batterier, combat-robotar, snabba mekaniska delar och (framöver) laserskärare och borrmaskiner. Verksamheten saknade ett dokumenterat förhållningssätt till säkerhet och barnskydd. Utan det kan varken volontärer, anställda ungdomar eller bygdegårdsföreningen ta ett tydligt ansvar.
 
+Viktigt: de minimirutiner som beskrivs här gäller från i dag, oavsett om det första anställningsprojektet är beviljat eller inte. SOP-systemet (ADR-0010) är rätt plats för detaljerade instruktioner — men grundreglerna kan inte vänta på bidrag.
+
 ## Beslut
 
 ### 1. Belastningsregistret för alla vuxna i verksamheten
@@ -18,7 +20,25 @@ Alla vuxna som regelbundet arbetar med barn i FORC — avlönade, volontärer, c
 
 Rutinen dokumenteras i FORC:s SOP-system (ADR-0010) och är ett krav från dag ett för avlönad personal.
 
-### 2. Riskbaserat säkerhetsarbete
+### 2. Tvåvuxenregeln
+
+**Minst två vuxna (18+) ska alltid finnas i lokalen när barn är där** — inte en. Regeln gäller oavsett antal barn.
+
+Skäl: en vuxen kan inte hantera en nödsituation (skada, brand, panik) och samtidigt hålla uppsikt över gruppen. Tvåvuxenregeln skyddar dessutom den enskilde vuxne mot ogrundade anklagelser.
+
+Undantag kan göras i undantagssituationer (en vuxen lämnar tillfälligt för toalettbesök etc.) men inte som norm. Om verksamheten inte kan säkra två vuxna ställs aktiviteten in.
+
+### 3. Namngiven säkerhetsansvarig
+
+**Erik Obitz är FORC:s säkerhetsansvarige** tills annan person utses. Rollen innebär:
+- Äger och reviderar riskloggen varje termin
+- Genomför eller delegerar säkerhetsronden inför varje tillfälle
+- Är kontaktperson vid incidenter
+- Fattar beslut vid tveksamma situationer (ställa in aktivitet, kalla nödhjälp)
+
+När avlönad personal tillkommer tas beslutet om vem som bär säkerhetsrollen formellt av styrelsen.
+
+### 4. Riskbaserat säkerhetsarbete
 
 FORC tillämpar ett riskbaserat förhållningssätt: risker identifieras, dokumenteras och hanteras proaktivt — inte reaktivt efter en incident.
 
@@ -30,56 +50,80 @@ FORC tillämpar ett riskbaserat förhållningssätt: risker identifieras, dokume
 
 Riskloggen revideras minst en gång per termin och vid varje ny aktivitet eller ny utrustning (P9: starta smått — men dokumentera riskerna innan du börjar).
 
-### 3. Säkerhetsronder
+### 5. Säkerhetsronder
 
 En kort säkerhetsrond genomförs inför varje aktivitetstillfälle:
-- Är nödutgångar tillgängliga?
+- Är nödutgångar tillgängliga och ej blockerade?
 - Är batterierna (LiPo etc.) i rätt skick och laddas rätt?
 - Är utrustning som inte används stängd/låst?
-- Finns första hjälpen-kit tillgängligt?
+- Finns första hjälpen-kit tillgängligt och komplett?
+- Är minst två vuxna med belastningsregisterutdrag på plats?
 
 Ronden tar 2–3 minuter. Den dokumenteras inte varje gång, men avvikelser noteras.
 
-### 4. Kända riskområden och grundregler
+### 6. Kända riskområden och grundregler
+
+Dessa grundregler gäller från i dag — de kräver inga SOP:ar, inga bidrag och ingen anställning.
 
 | Riskområde | Grundregel |
 |-----------|-----------|
-| **LiPo-batterier** | Laddas aldrig obevakat. Förvaras i brandsäker påse. Puffade batterier kasseras omedelbart. |
-| **Combat-robotar** | Säkerhetszon markeras. Robotar aktiveras bara i arenan. Publik bakom avgränsning. |
-| **Varm lim, skalpeller** | Vuxen eller erfaren ledare närvarande. Barn under 10 år med handledning. |
-| **Laserskärare** (framtida) | Separata rutiner tas fram innan utrustning köps. |
-| **Barn utan vuxen** | Minst en vuxen (18+) med belastningsregisterutdrag ska alltid finnas i lokalen när barn är där. |
+| **LiPo-batterier** | Laddas aldrig obevakat. Förvaras i brandsäker påse. Puffade batterier kasseras omedelbart. Vid brand: evakuera, kalla 112, använd inte vatten. |
+| **Combat-robotar** | Säkerhetszon markeras tydligt. Robotar aktiveras aldrig utanför arenan. Publik och deltagare bakom avgränsning när robotar är aktiva. |
+| **Inomhusflyg (mini-drönare, borstlösa modeller)** | Skyddsglasögon obligatoriskt för alla i rummet under flygning. Propellrar är inte leksaker — de skär. Flygning bara i avgränsat utrymme. |
+| **Varm lim, skalpeller, lödning** | Vuxen eller erfaren ledare (15+) närvarande. Barn under 10 år med handledning för varmt lim. Lödning bara med vuxen bredvid. |
+| **Laserskärare** (framtida) | Separata rutiner tas fram och godkänns av säkerhetsansvarig innan utrustning köps in. |
 
-### 5. Försäkring
+### 7. Minimiincidentrutin
+
+Vid incident (skada, brand, nödsituation):
+
+1. **Säkra platsen** — flytta barn bort från faran
+2. **Kalla hjälp** — 112 vid allvarlig skada eller brand
+3. **Ge första hjälpen** — första hjälpen-kit finns alltid i lokalen
+4. **Meddela förälder/vårdnadshavare** — samma dag
+5. **Dokumentera** — skriv ner vad som hände, datum, tid, vilka som var med, vad som gjordes. Skickas till säkerhetsansvarig inom 24h.
+6. **Meddela bygdegårdsföreningens styrelse** — vid allvarligare incident
+
+Incidentdokumentation sparas och används för att uppdatera riskloggen.
+
+### 8. Försäkring
 
 Verksamheten täcks av bygdegårdsföreningens försäkring. Det ska verifieras att:
 - Barn och ungdomar som deltar är täckta under aktiviteterna
 - Utrustning (robotar, elektronik) är täckt vid stöld och brand
-- Ansvarsförsäkringen täcker verksamhetens art
+- Ansvarsförsäkringen täcker verksamhetens art, inklusive combat-robotar och inomhusflyg
 
 Verifiering görs en gång per år och dokumenteras.
 
-### 6. SOP-systemet är rätt plats för detaljerade rutiner
+### 9. SOP-systemet är rätt plats för detaljerade rutiner
 
-Detta ADR dokumenterar principer och ramar. Detaljerade instruktioner — hur man hanterar en LiPo-brand, vad man gör om ett barn skadar sig, hur rondlistan ser ut — hör hemma i FORC:s SOP-system (ADR-0010, beslut 4–5). SOP:arna tas fram som en del av det första anställningsprojektet.
+Detta ADR dokumenterar principer, ramar och minimirutiner som gäller nu. Detaljerade instruktioner — steg-för-steg LiPo-hantering, fullständig rondchecklista, utbildningsplan för nya ledare — hör hemma i FORC:s SOP-system (ADR-0010). SOP:arna tas fram som en del av det första anställningsprojektet.
 
 ## Motivering
 
-Säkerhet och barnskydd är inte administrativa krav man uppfyller för att de måste — de är det som gör att barn, föräldrar och ledare kan vara i rummet med koncentrationen på projektet istället för på riskerna. Ett riskbaserat förhållningssätt är dessutom ett krav för de flesta bidragsgivare och arbetsgivare.
+Säkerhet och barnskydd är inte administrativa krav man uppfyller för att de måste — de är det som gör att barn, föräldrar och ledare kan vara i rummet med koncentrationen på projektet istället för på riskerna.
 
-Belastningsregistret är en lägsta rimlig tröskel för en organisation som arbetar med barn.
+Tvåvuxenregeln och namngiven ansvarig är de två viktigaste ändringarna från föregående version: en regel som säger "minst en vuxen" är i praktiken ingen regel, och en risklogg utan ägare förfaller alltid.
+
+Minimiincidentrutinen existerar för att man inte ska behöva tänka när man är stressad.
 
 ## Konsekvenser
 
 **Positiva:**
-- Klargör ansvar för vuxna i verksamheten.
+- Klargör ansvar för vuxna i verksamheten — namngiven roll, inte diffust kollektivt ansvar.
+- Tvåvuxenregeln skyddar både barnen och de vuxna.
+- Minimirutinerna gäller nu, oavsett projektfinansiering.
 - Stärker FORC:s trovärdighet mot kommunen, bidragsgivare och föräldrar.
-- Riskloggen gör att man faktiskt tänker igenom nya aktiviteter och utrustning.
 
 **Negativa / risker:**
+- Tvåvuxenregeln kan tvinga inställda aktiviteter om volontärbemanning sviktar.
 - Belastningsregisterrutinen kräver administration.
-- Riskloggen förfaller om ingen äger den — utse alltid en ansvarig.
+- Riskloggen förfaller om säkerhetsansvarig inte aktivt äger den.
 
 ## Uppföljning
 
-Har alla aktiva vuxna visat belastningsregisterutdrag? Är riskloggen uppdaterad inför nuvarande termin? Har försäkringen verifierats mot verksamhetens art?
+- Har alla aktiva vuxna visat belastningsregisterutdrag?
+- Är riskloggen uppdaterad inför nuvarande termin?
+- Har försäkringen verifierats mot verksamhetens faktiska aktiviteter (inkl. combat och inomhusflyg)?
+- Finns skyddsglasögon i lokalen för inomhusflyg?
+- Finns ett komplett första hjälpen-kit?
