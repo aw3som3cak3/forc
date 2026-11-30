@@ -85,7 +85,17 @@ Resultatet är att nästa person kan anställas med ett faktiskt format att jobb
 
 Erik avlönas inte och behöver inte avlönas i nuläget. Hans tid är en legitim in-kind-resurs i projektansökningar — ofta ett avgörande bidrag för att uppnå den medfinansiering finansiärer kräver. Projektbudgetar kan därmed fokuseras på ungdomslöner och material.
 
-### 7. Prioriterad finansieringskanal per projektyp
+### 7. Styrningsmodell och beslutsordning
+
+**Ramverk: föreningsdemokrati.** FORC är en verksamhet inom Kaxås bygdegårdsförening och lyder under föreningens stadgar och demokratiska struktur. Det är inte en svaghet — det är en inbyggd legitimitet och ett inbyggt mandat.
+
+**Strategiska beslut fattas vid föreningsmöten.** Beslut som påverkar FORC:s inriktning, ekonomi eller organisation av strategisk karaktär — att acceptera en ny ADR, att godkänna en projektansökan, att anställa — förbereds och formaliseras vid föreningsmöten (ordinarie eller extra). Beslutsunderlaget tas fram i förväg.
+
+**Beslutsordning för operativa beslut.** För att verksamheten inte ska segna i formalia ska en beslutsordning tas fram som klargör vad operativa roller kan besluta utan föreningsmötets godkännande. Exempel: säkerhetsansvarig beslutar om att ställa in en aktivitet; projektledare beslutar om inköp under ett visst belopp; Erik beslutar om träffinnehåll löpande. Beslutsordningen tas fram som en leverabel i det första anställningsprojektet.
+
+**Jävshantering.** Erik är operativ ledare, in-kind-resurs i projektansökningar och styrelseledamot i den förening som är arbetsgivare och hyresvärd. Vid beslut som direkt rör Eriks egna engagemang, ersättning eller avtal lämnar han styrelserummet och deltar inte i beslutets beredning eller röstning. Detta dokumenteras i mötesprotokoll.
+
+### 8. Prioriterad finansieringskanal per projektyp
 
 | Projektyp | Primär kanal | Sekundär kanal |
 |-----------|-------------|---------------|

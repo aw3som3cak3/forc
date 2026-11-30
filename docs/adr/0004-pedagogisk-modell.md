@@ -31,6 +31,12 @@ Många deltagare och ledare börjar i toppen — med projekten — och det är h
 
 5. Matrisen lever i ett eget dokument (`docs/modell/kompetensmatris.md`) som populeras och itereras löpande, separat från detta ADR.
 
+6. **Reverserad progressionsdesign:** Varje vertikal designas uppifrån och ned. Startpunkten är vad de erfarna deltagarna gör — sedan förenklas det tills det är möjligt i F-klass. Aktiviteten ska förbli igenkännbar: en yngre deltagare ska kunna se vad de äldre gör och förstå att de gör *samma sak*, fast svårare. En F-klassare som bygger en enkel robot med en sensor och kör den på en bana gör robotik. En F-klassare som "gör ett scenario" med ett tema gör inte robotik — det är ett annat format.
+
+   FLL Explorer är motexemplet: de erbjuder inte en förenklad robotbana utan ett tematiskt scenario med minst en sensor och en motor. Från ett barns perspektiv är det inte en enklare version av det de äldre gör — det är något annat. FORC:s regel: designa varje vertikal med en tydlig minimiversion som F-klassare kan möta och som direkt pekar mot vad de kan bli.
+
+7. **Inkludering som universell design:** Alla barn behandlas lika oavsett kön, etnicitet eller bakgrund. Det är inte en särskild anpassning — det är en designprincip. En verksamhet som fungerar för flickor, barn från icke-akademikerfamiljer och barn med begränsad förkunskap fungerar bättre för alla. Progressionssteg som börjar i F-klass är inkludering i handling: när alla vertikaler har en F-klassningång behöver ingen börja på en nivå där de redan är efter.
+
 ## Motivering
 
 Programmering hör till tillverkningslagret — inte grundlagret — för att det är ett tillverkningsverktyg: du tillverkar beteende med kod på samma sätt som du tillverkar struktur med papp. Men programmering *kräver* grundlagret (matte, läsning) och kan inte fungera utan det. Hierarkin är inte godtycklig.
