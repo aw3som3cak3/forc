@@ -20,13 +20,17 @@ Alla vuxna som regelbundet arbetar med barn i FORC — avlönade, volontärer, c
 
 Rutinen dokumenteras i FORC:s SOP-system (ADR-0010) och är ett krav från dag ett för avlönad personal.
 
-### 2. Tvåvuxenregeln
+### 2. Tvåvuxenregeln — norm och nuläge
 
-**Minst två vuxna (18+) ska alltid finnas i lokalen när barn är där** — inte en. Regeln gäller oavsett antal barn.
+**Norm (målläge):** Minst två vuxna (18+) ska alltid finnas i lokalen när barn är där. Regeln gäller oavsett antal barn. Skäl: en vuxen kan inte hantera en nödsituation och hålla uppsikt över gruppen samtidigt. Tvåvuxenregeln skyddar dessutom den enskilde vuxne mot ogrundade anklagelser.
 
-Skäl: en vuxen kan inte hantera en nödsituation (skada, brand, panik) och samtidigt hålla uppsikt över gruppen. Tvåvuxenregeln skyddar dessutom den enskilde vuxne mot ogrundade anklagelser.
+**Nuläge (dokumenterad övergångsrisk):** FORC drivs idag av en person. Det gör att tvåvuxenregeln i strikt mening inte kan uppfyllas konsekvent. Detta är en av flera risker som har samma rot: nyckelpersonsberoendet. Samma beroende skapar säkerhetsrisken, kontinuitetssrisken (vad händer om Erik är sjuk?) och skalbarhetsbegränsningen (verksamheten kan inte växa utan fler vuxna).
 
-Undantag kan göras i undantagssituationer (en vuxen lämnar tillfälligt för toalettbesök etc.) men inte som norm. Om verksamheten inte kan säkra två vuxna ställs aktiviteten in.
+**Övergångsregel tills cowork är etablerat och projekt bemannat:** Minst en ytterligare vuxen ska finnas *i byggnaden* — en förälder som väntar, en cowork-deltagare, en volontär. De är inte formellt ansvariga men de är inte heller frånvarande. Erik ensam i låst lokal med barn utan annan vuxen i byggnaden är inte acceptabelt.
+
+**Konsekvens för projektet:** Det första anställningsprojektet bör finansiera *två* ungdomar, inte en. En ensam ungdom i verksamheten är samma problem som idag — de kan vara sjuka, sluta, och de bör inte ensamma ha ansvar för barn. Två ger redundans och uppfyller normen. Argumentet är starkt i bidragsansökningar: "Vi behöver täckning för två för att en ensam är precis det vi försöker lösa."
+
+Risken dokumenteras och revideras varje termin. Se även `docs/risker.md` — Nyckelpersonsberoendet.
 
 ### 3. Namngiven säkerhetsansvarig
 

@@ -7,10 +7,22 @@
 
 ## Organisatoriska risker
 
-### Erik som singel punkt av fel
-FORC är i praktiken beroende av en person. Om Erik slutar, sjuknar eller tappar orken — vad händer?
-- Mitigering på sikt: avlönad personal, dokumenterade SOP:ar, styrelseengagemang.
-- Mitigering nu: ingenting. Det är en öppen risk.
+### Nyckelpersonsberoendet — en rot, tre symptom
+
+FORC drivs av en person. Det är inte tre separata risker — det är samma rot som visar sig på tre ställen:
+
+| Symptom | Konsekvens |
+|---------|-----------|
+| **Säkerhet** | Tvåvuxenregeln (ADR-0011) kan inte uppfyllas konsekvent — Erik kan inte vara två vuxna |
+| **Kontinuitet** | Om Erik är sjuk, skadad eller slutar — verksamheten stannar |
+| **Skalbarhet** | Fler barn, fler format och utåtriktat arbete kräver fler vuxna — tillväxt är blockerad |
+
+Samma lösning adresserar alla tre: bemannat projekt med minst två ungdomar.
+
+**Varför två och inte en:** En ensam ungdom i verksamheten reproducerar exakt samma problem. De kan vara sjuka, sluta, och bör inte ensamma ha ansvar för barn. Två ger redundans — de kan täcka varandra, uppfyller tvåvuxenregeln, och skapar en verksamhet som inte är personberoende. Det är ett starkt argument i bidragsansökningar.
+
+- Mitigering på sikt: det första anställningsprojektet finansierar två ungdomar, cowork-modellen skapar ambient vuxennärvaro (ADR-0001).
+- Mitigering nu: minst en ytterligare vuxen i byggnaden vid varje aktivitet (se ADR-0011 övergångsregel).
 
 ### Bygdegårdsföreningens stöd försvinner
 Om styrelsen byts ut och nya ledamöter inte förstår eller stödjer FORC:s ambition.
