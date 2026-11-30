@@ -25,3 +25,4 @@ Se även [Arkitekturprinciper](principles.md) (P1–P7) som ADR:erna refererar t
 | [ADR-0005](0005-tillvaxtmodell.md) | Tillväxtmodell och investeringsstrategi | Accepted | 👥 | P5, P6, P9 | 2026-11-29 |
 | [ADR-0006](0006-anstallningsfilosofi.md) | Anställningsfilosofi | Accepted | 👥 | P4, P6, P9 | 2026-11-29 |
 | [ADR-0007](0007-pipeline-partnerskap.md) | Pipeline-partnerskap med industrin | Proposed | 🌍 | P3, P7, P9 | 2026-11-29 |
+| [ADR-0008](0008-rumslig-princip.md) | Rumslig princip — hub och stationer | Accepted | 🏔️ | P1, P2, P5, P8, P9 | 2026-11-30 |
