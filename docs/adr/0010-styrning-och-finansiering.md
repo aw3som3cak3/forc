@@ -10,6 +10,8 @@
 
 FORC saknade dokumenterad styrningsmodell och finansieringsstruktur. Utan det går ADR-0006 (anställningsfilosofi) och ADR-0009 (samverkan) inte att bedöma: de förutsätter en arbetsgivare, ett konto och en startmotor.
 
+En tidigare version av detta beslut beskrev "kapacitetshöjning finansieras uteslutande med projektbidrag" — en formulering som skapade en skenbar motsägelse med ADR-0009:s mål om tjänade intäkter. Den reviderade modellen nedan klargör lagringen och sekvensen.
+
 ## Beslut
 
 ### 1. Bygdegårdsföreningen är legal entitet och arbetsgivare
@@ -21,48 +23,69 @@ FORC är inte en separat förening. FORC är en verksamhet inom och driven av Ka
 
 Relationen är ömsesidig — inte välgörenhet. FORC är en av föreningens starkaste tillgångar för dess fortsatta existens och relevans.
 
-### 2. Tvålagers finansieringsmodell
+### 2. Tvålagers finansieringsmodell med sekvens
 
-| Lager | Finansieras av | Används till |
-|-------|---------------|-------------|
-| **Drift** | Sponsring, egna event (game party, tävlingar), gåvor, resebidrag (FLL-vinster) | Löpande träffar, material, anmälningsavgifter, förbrukningsmaterial |
-| **Kapacitetslyft** | Projektbidrag (extern finansiering) | Ny personal, nya format, ny infrastruktur, SOP-utveckling |
+Styrande princip: projektpengar är bundna till projektet och kan bara användas till det projektet avser. Reguljära intäkter är fria och bär driften. Dessa är inte alternativa modeller — de är lager som bygger på varandra.
 
-Sponsring och event kan inte finansiera personalförstärkning på ett hållbart sätt. Kapacitetshöjning finansieras uteslutande med projektbidrag. Det gör att varje kapacitetslyft kräver ett väldefinierat projekt med syfte, budget, tidshorisont och leverabler.
+| Lager | Finansieras av | Används till | Karaktär |
+|-------|---------------|-------------|---------|
+| **Bas — drift** | Sponsring, event (game party, tävlingar), gåvor, resebidrag, cowork-hyra | Löpande träffar, material, anmälningsavgifter | Fri användning, bär vardagsverksamheten |
+| **Supplement — kapacitetslyft** | Projektbidrag (extern finansiering) | Ny personal, nya format, ny infrastruktur, SOP-utveckling | Strikt bunden till projektets syfte och budget |
 
-### 3. Eriks tid är in-kind-resurs
+**Sekvensen:** Projektbidrag bygger kapaciteten → kapaciteten möjliggör fler AW-gig och event → de tjänade intäkterna växer och tar över mer → nästa kapacitetshöjning finansieras av nästa projekt.
 
-Erik avlönas inte och behöver inte avlönas. Hans tid är en in-kind-resurs i projektansökningar — vilket är ett legitimt och ofta avgörande bidrag i bidragsansökningar. Det innebär att projektbudgetar kan fokuseras på ungdomslöner och material.
+Likt Tekniska museet och liknande organisationer är basen alltid reguljära intäkter som drygas ut med projektpengar. Projekten är startmotorn, inte drivlinan.
 
-Vid hög arbetsbelastning kan andra vuxna rekryteras som projektledare eller arbetsledare — också möjligtvis in-kind, eller finansierade via projektbudgeten.
+### 3. Rörlig termsanställning — inte FTE
 
-### 4. Projektportfölj som motor för framåtrörelse
+Anställningen av unga vuxna sker i termsbaserade deltidstjänster, inte som heltidstjänster.
 
-Varje större kapacitetssteg definieras som ett formellt projekt:
+**Exempel:** "Vi vill anställa dig 8 h/vecka under hela hösten 2027."
 
-- Definierat problem och behov
-- Definierade leverabler (inkl. eventuella SOP:ar och dokumentation)
-- Budget med in-kind och kontanta kostnader
-- Tidshorisont (typiskt 12–24 månader)
-- Utvärderingsplan (vad visar att projektet lyckades?)
+Det gör att:
+- Kostnaden skalar med aktiviteten — inga fasta helårskostnader under uppbyggnadsfasen
+- Det är ett ärligt erbjudande: "Det här är ett projektjobb. Vi lovar ingenting efter hösten, men vi tror att det vi lär oss ger oss underlag att söka nytt projekt och fortsätta."
+- Tröskeln för att starta är lägre — ett projekt kan finansiera 160 h (8 h × 20 veckor) utan att behöva bära 2 000 h/år
 
-Projekt är inte synonymt med komplicerat. Ett projekt kan vara litet och fokuserat.
+**Omvänd beräkning:** 160 h × 2 ungdomar = 320 h/termin. Med ungdomslön (~150 kr/h) + arbetsgivaravgifter ≈ 64 000 kr/termin = 128 000 kr/år. Det är inom spannet av FORC:s nuvarande intäkter vid ett gott år — dvs. ett fungerande AW-gig-spår behöver inte vara stort för att bära det.
+
+### 4. Projektkaskad — projekt finansierar varandra i sekvens, inte i silos
+
+Projekt är aldrig det sista projektet. Mekanismen:
+
+```
+HT2027  Projekt 1 startar (SOP + pilot drop-in, 1 person)
+         ↓ ansökan om Projekt 2 skickas in under HT2027
+VT2028  Projekt 1 avslutas med utvärdering
+         Projekt 2 startar (annan satsning, ny person eller utökad roll)
+         ↓ AW-gig-intäkter har vuxit under Projekt 1-perioden
+HT2028  Terminsvis beslut: hur mycket kan bäras av egna intäkter,
+         hur mycket kräver nästa projekt?
+```
+
+Varje projektslutt är ett **planerat utvärderingsbeslut**, inte en klipppunkt: *"Har vi nått tillräcklig reguljär intäkt för att fortsätta utan nytt bidrag, eller söker vi Projekt 3?"*
+
+Projekten skapar också underlag för varandra: Projekt 1 bevisar att drop-in fungerar → Projekt 2 kan sökas med evidens → Projekt 3 kan sökas med ännu starkare evidens.
 
 ### 5. Lösning på personalens catch-22
 
 Problemet: drop-in och utåtriktat arbete kräver personal. Personal kräver format och SOP:ar. SOP:ar uppstår inte utan att någon jobbar.
 
-**Lösning:** Det första anställningsprojektet har *SOP-skapandet som leverabel*, inte drop-in-drift som leverabel. Sekvensen:
+**Lösning:** Det första anställningsprojektets leverabel är SOP-skapandet, inte drop-in-drift. Sekvensen:
 
-1. Projektet finansierar en ungdom på deltid under 12 månader
-2. Hen börjar med att delta i befintliga träffar — strukturerat arbete finns redan där
-3. Under projektperioden dokumenteras vad som görs: det blir FORC:s första SOP:ar
-4. Mot slutet av projektet körs 3–5 pilot drop-in-sessioner
+1. Projektet finansierar en ungdom 8 h/vecka under en termin
+2. Hen deltar i befintliga träffar — strukturerat arbete finns redan
+3. Under terminen dokumenteras vad som görs: det blir FORC:s första SOP:ar
+4. Mot slutet körs 3–5 pilot drop-in-sessioner
 5. Leverabel: en testad, dokumenterad driftsmodell och en utbildad person
 
-Resultatet är att nästa person kan anställas med ett faktiskt format att jobba i.
+Resultatet är att nästa person kan anställas med ett faktiskt format att jobba i — och att Projekt 2:s ansökan kan referera till Projekt 1:s resultat.
 
-### 6. Prioriterad finansieringskanal per projektyp
+### 6. Eriks tid är in-kind-resurs
+
+Erik avlönas inte och behöver inte avlönas i nuläget. Hans tid är en legitim in-kind-resurs i projektansökningar — ofta ett avgörande bidrag för att uppnå den medfinansiering finansiärer kräver. Projektbudgetar kan därmed fokuseras på ungdomslöner och material.
+
+### 7. Prioriterad finansieringskanal per projektyp
 
 | Projektyp | Primär kanal | Sekundär kanal |
 |-----------|-------------|---------------|
@@ -75,23 +98,29 @@ Bygdemedel är bevisad kanal för bygdegården. Arvsfonden och MUCF kräver mer 
 
 ## Motivering
 
-Reviewern av detta dokument noterade korrekt att ADR-0006 och ADR-0009 inte går att bedöma utan en ekonomisk modell. Den modell som beskrivs här är inte aspirationell — den beskriver hur FORC redan fungerar (drift via event/sponsring) och lägger till den saknade biten (projektbidrag för kapacitetslyft).
+Den tvålagersmodellen med sekvens speglar hur liknande organisationer (Tekniska museet, kulturföreningar, idrottsföreningar med externa satsningar) faktiskt fungerar: en stabil bas av reguljära intäkter, kompletterad med projektbidrag för varje kapacitetshöjning.
 
-Vattenfallsprojekt passar bidragsfinansieringslogiken väl: finansiärer vill se ett definierat syfte, en tydlig leverabel och en utvärderingspunkt. Det är inte en svaghet utan en matchning mot finansiärernas krav.
+Rörlig termsanställning är mer ärlig mot den som anställs och mer realistisk mot finansiärerna. Arvsfonden vill se en hållbarhetsplan — att visa att kostnaden skalar med aktiviteten och att du har en utvärderingspunkt är ett starkare argument än ett löfte om fast tjänst som inte kan hållas.
+
+Projektkaskaden löser exit-problemet: det finns inget "slut", det finns en terminsvis fråga om finansieringsmix.
 
 ## Konsekvenser
 
 **Positiva:**
 - Klargör vem som är arbetsgivare och varifrån lön kan komma.
+- Rörlig termsanställning sänker tröskeln för att anställa den första personen.
+- Projektkaskaden skapar evidens för varje ny ansökan.
+- In-kind-modellen för Erik gör projekten mer finansierbara.
 - Bryter personalens catch-22 med ett första projekt vars leverabel är SOP:ar.
-- In-kind-modellen för Erik gör projekten mer finansierbara utan att han behöver en lön.
-- Projekt-tänket skapar tydliga milstolpar istället för diffus framåtrörelse.
 
 **Negativa / risker:**
 - Projektfinansiering kräver ansökningsarbete — tid Erik eller annan vuxen måste bidra med.
-- Bidrag finansierar projekt men inte alltid löpande drift *efter* projektet — tänk redan i ansökan på hur aktiviteten övergår till driftsfinansiering.
-- Arvsfonden och liknande kräver typiskt 3-åriga projekt — planera för vad som händer när projektet är slut.
+- Termsanställning ger lägre kontinuitet — kunskap riskerar att försvinna mellan terminerna.
+- Arvsfonden kräver typiskt 3-åriga projekt — planera för överlappande sökcykel så att Projekt 2 startar innan Projekt 1 är slut.
 
 ## Uppföljning
 
-Är det första anställningsprojektet definierat och inlämnat? Har bygdegårdsföreningens styrelse tagit formellt beslut om FORC som strategisk verksamhet? Har vi en in-kind-kalkyl för Erik som kan användas i ansökningar?
+- Har bygdegårdsföreningens styrelse tagit formellt beslut om FORC som strategisk verksamhet?
+- Är Projekt 1 (SOP + pilot drop-in) definierat och klart att söka?
+- Har vi en in-kind-kalkyl för Erik som kan användas i ansökningar?
+- Vad är den faktiska reguljära intäkten VT2027 — är vi på väg mot det tröskelvärde som bär en termsanställning?
