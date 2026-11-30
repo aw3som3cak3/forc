@@ -31,9 +31,14 @@ Format: chattgrupp (låg tröskel), seminarier (ett par per termin), fysiska tr�
 
 FORC håller öppet på helger och utvalda kvällar utan anmälan. En nyfiken förälder, ett barn som vill göra mer, en lärare som funderar på FLL — alla kan komma, se hur det ser ut, ställa frågor.
 
-Drop-in kräver **bemanning**, inte Erik. Det är precis den roll som avlönad personal i "myndig utan annan sysselsättning"-kategorin (ADR-0006) fyller: någon ung som är där, kan svara på frågor, och representerar FORC trovärdigt.
+Drop-in möjliggörs av **ambient närvaro**, inte schemalagd bemanning. Cowork-deltagare som är i lokalen för sin egen skull utgör ett naturligt vuxenlager — inte som föräldravakter, men som tillgängliga vuxna om något händer (ADR-0001 beslut 6). Det gör att en ung person som håller i drop-in inte behöver vara ensamt ansvarig.
 
-Drop-in kan inte öppnas konsekvent förrän den bemanningen finns. Det är ett P9-beslut: starta inte drop-in innan du kan hålla det.
+Prioriteringsordningen för att öppna drop-in:
+1. Cowork-närvaro finns i lokalen under tider man vill ha drop-in (lägsta krav)
+2. En ung person med intresse och FORC-erfarenhet är med
+3. Fullt uthållig drop-in kräver avlönad personal ur "myndig utan annan sysselsättning"-kategorin (ADR-0006)
+
+Drop-in konsekvent och uthålligt kan inte utlovas förrän steg 3 finns. Men ett första försök kan göras tidigare.
 
 ### 4. FORC-ägda events
 

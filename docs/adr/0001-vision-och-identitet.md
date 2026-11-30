@@ -25,7 +25,9 @@ Med den här farten är det rätt tid att formulera vad FORC vill vara på lång
 
 5. Ambitionsnivån är internationell: FLL-lag som tävlar på världsnivå, globala maker-communities (Flite Test), och Kaxås som en destination dit andra åker.
 
-6. **Tekniskt självförtroende** är ett explicit mål för FORC — inte bara teknisk kompetens. FORC syftar aktivt till att ge teknisk självidentitet till barn som annars inte skulle forma den: flickor, barn från icke-akademikerfamiljer, barn i en avfolkningsby som inte sett sig ha en naturlig väg in i tekniken.
+6. **Cowork är operativ infrastruktur**, inte bara en identitetsmarkör. Cowork-deltagare som är i lokalen för sin egen skull skapar en *ambient vuxennärvaro* — de är inte föräldravakter eller volontärer, men de finns tillgängliga om något händer. Det är det som gör drop-in och självständig barnverksamhet möjlig utan att Erik alltid behöver vara operativt aktiv. Fler cowork-medlemmar = bredare ambient vuxenlager.
+
+7. **Tekniskt självförtroende** är ett explicit mål för FORC — inte bara teknisk kompetens. FORC syftar aktivt till att ge teknisk självidentitet till barn som annars inte skulle forma den: flickor, barn från icke-akademikerfamiljer, barn i en avfolkningsby som inte sett sig ha en naturlig väg in i tekniken.
 
 ## Motivering
 
@@ -40,6 +42,7 @@ Valet att vara ett center snarare än en klubb är avgörande för hållbarheten
 **Positiva:**
 - Tydlig, stark identitet som är lätt att kommunicera utåt.
 - Tekniskt självförtroende som explicit mål gör FORC:s värde tydligare mot skola, kommunen och finansiärer.
+- Cowork som operativ infrastruktur gör verksamheten möjlig utan att vara beroende av en enskild persons aktiva närvaro varje kväll.
 - Skapar utrymme för cowork och vuxna projekt som naturlig del av centret.
 - Positionerar Kaxås som en tillgång, vilket stärker byns självkänsla och kan motverka avfolkning.
 - Ger ett riktmärke för beslut: *"Är detta världsklass? Är detta ett center?"*
