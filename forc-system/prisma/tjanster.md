@@ -1,65 +1,108 @@
-# Prisma: Tjänster
+# Tjänstekatalog — FORC
 
-> Vad "Leverans" och "Mottagare" betyder i tjänstekontexten.  
-> En tjänst är ett löfte till en specifik mottagare — inte en aktivitet, inte en process. Processen är hur vi levererar det. Tjänsten är vad mottagaren faktiskt får.
-
----
-
-## Tjänstekarta
-
-### Till barn och unga
-
-| Tjänst | Löftet | Mottagare | Levereras via | Fas-krav |
-|--------|--------|-----------|--------------|---------|
-| **Kärntillträff** | "Du får bygga och testa saker som rör sig, med vuxna som kan svara på dina frågor" | Barn 6–16 | Kärntillträff-processen | Fas 0 (pågår) |
-| **FLL-deltagande** | "Du tävlar i ett lag som är välförberett — vi syftar på toppen" | Barn 10–16 | FLL-träffar + tävling | Fas 0 (pågår) |
-| **Drop-in** | "Du kan komma utan att ha bokat" | Barn + unga | Drop-in-process | Fas 1 (kräver pivot-person) |
-
-### Till föräldrar och familjer
-
-| Tjänst | Löftet | Mottagare | Levereras via | Fas-krav |
-|--------|--------|-----------|--------------|---------|
-| **Trygg aktivitet** | "Ditt barn är i trygga händer — vi har rutiner, säkerhetskontroller och kompetens" | Föräldrar | ADR-0011 + SOP:ar | Fas 0 (delvis — tvåvuxenregel öppen risk) |
-| **Tredje platsen** | "Det finns en plats i byn dit ni kan höra" | Familjer + lokalsamhälle | Kultur.md, öppenhet | Fas 0 (pågår) |
-
-### Till cowork-gäster
-
-| Tjänst | Löftet | Mottagare | Levereras via | Fas-krav |
-|--------|--------|-----------|--------------|---------|
-| **Arbetsplats** | "En lugn, välutrustad plats att jobba på, utanför hemmet" | Distansarbetande | Cowork-drift | Fas 0 (pågår, 1 plats kvar) |
-| **Community-event (AW)** | "Ett tillfälle att nätverka och vara social i byn" | Cowork-gäster + lokala | AW-processen | Fas 1 (kräver pivot-person) |
-
-### Till skolor och fritids
-
-| Tjänst | Löftet | Mottagare | Levereras via | Fas-krav |
-|--------|--------|-----------|--------------|---------|
-| **Kompetensvisit** | "Vi kommer ut till er och visar vad barn kan göra med teknik" | Lärare/fritids + barn | Skolbesöks-processen | Fas 1 (kräver myndig person) |
-| **Lånbart format** | "Ni kan låna vår metodik och material för era egna tillfällen" | Fritidspedagoger | Pedagogisk dokumentation | Fas 2+ |
-
-### Till bygdegårdsföreningen
-
-| Tjänst | Löftet | Mottagare | Levereras via | Fas-krav |
-|--------|--------|-----------|--------------|---------|
-| **Hyreinkomst** | "FORC är en stabil hyresgäst" | Föreningen | Driftavtal | Fas 0 (pågår) |
-| **Bidragsunderlag** | "FORC-verksamheten stärker föreningens ansökningar" | Föreningen | Aktivitetsrapporter | Fas 0 (pågår) |
-| **Synlighet och syfte** | "Bygdegården är inte bara en lokal — den är en aktiv plats" | Föreningen + bygden | Extern kommunikation | Fas 0 (pågår) |
+Varje tjänst är ett levererat värde till en namngiven mottagargrupp.
 
 ---
 
-## Tjänster vi INTE levererar (ickemål)
+## Aktiva tjänster
 
-- Dagis eller barnomsorg
-- Läxhjälp eller skolstöd
-- Bredbandsutbyggnad eller samhällsservice
-- Professionell forskning (vi dokumenterar för verksamheten, inte för akademin)
+### FORC-TJ-001 — Kärntillträff Robot
+
+| Fält | Värde |
+|------|-------|
+| **Tjänst** | Kärntillträff Robot |
+| **Beskrivning** | Strukturerat bygge och programmering med Lego Mindstorms/Spike, combat robots |
+| **Målgrupp** | Barn 6–16 år |
+| **Ansvarig** | Erik Obitz |
+| **Schema** | _(fyll i — ex. lördagar 10–12)_ |
+| **Plats** | FORC-lokalen, Kaxås Bygdegård |
+| **Pris** | _(fyll i)_ |
+| **Kapacitet** | _(fyll i — max antal deltagare)_ |
+| **Status** | ✅ Aktiv |
+| **Process** | [sop/sop-kärntillträff-robot-v1.md](../sop/) _(ej skriven ännu)_ |
 
 ---
 
-## Beroenden in
+### FORC-TJ-002 — Kärntillträff Flyg
 
-- **← Processer**: En tjänst kan inte levereras utan sin process (repeterbart, dokumenterat)
-- **← Roller**: En tjänst som kräver pivot-person kan inte levereras förrän rollen är fylld
+| Fält | Värde |
+|------|-------|
+| **Tjänst** | Kärntillträff Flyg |
+| **Beskrivning** | Bygge av Flite Test-plan i foam board, flygning inomhus/utomhus |
+| **Målgrupp** | Barn 6–16 år |
+| **Ansvarig** | Erik Obitz |
+| **Schema** | _(fyll i)_ |
+| **Plats** | FORC-lokalen / utomhus (väder beroende) |
+| **Pris** | _(fyll i)_ |
+| **Kapacitet** | _(fyll i)_ |
+| **Status** | ✅ Aktiv |
+| **Process** | [sop/sop-kärntillträff-flyg-v1.md](../sop/) _(ej skriven ännu)_ |
 
-## Beroenden ut
+---
 
-- **→ Partners**: Partners väljs utifrån vilka tjänster vi levererar och vilka som ger oss legitimitet
+### FORC-TJ-003 — FLL-träning och tävling
+
+| Fält | Värde |
+|------|-------|
+| **Tjänst** | FLL Explorer / Challenge |
+| **Beskrivning** | Laget tränar och deltar i FIRST Lego League-tävling |
+| **Målgrupp** | Barn 10–16 år (urval) |
+| **Ansvarig** | Erik Obitz |
+| **Schema** | Terminsvis — tätare inför tävling |
+| **Plats** | FORC-lokalen + tävlingsplats |
+| **Pris** | _(fyll i — licens + resor)_ |
+| **Kapacitet** | Lag om 2–10 barn |
+| **Status** | ✅ Aktiv |
+| **Process** | _(sop saknas)_ |
+
+---
+
+### FORC-TJ-004 — Cowork
+
+| Fält | Värde |
+|------|-------|
+| **Tjänst** | Cowork-plats |
+| **Beskrivning** | Fast arbetsplats i FORC-lokalen för distansarbetande |
+| **Målgrupp** | Yrkesverksamma i närheten |
+| **Ansvarig** | Erik Obitz |
+| **Schema** | Löpande (kontorstider) |
+| **Plats** | FORC-lokalen, dedikerat cowork-utrymme |
+| **Pris** | _(fyll i — månadshyra)_ |
+| **Kapacitet** | _(fyll i — antal platser, varav X lediga)_ |
+| **Status** | ✅ Aktiv |
+| **Process** | _(sop saknas)_ |
+
+---
+
+## Tjänster under utveckling (Fas 1)
+
+### FORC-TJ-010 — Drop-in
+
+| Fält | Värde |
+|------|-------|
+| **Tjänst** | Drop-in |
+| **Beskrivning** | Öppen tillträff utan förbokning |
+| **Målgrupp** | Barn och unga |
+| **Status** | ⏳ Fas 1 — kräver pivot-person |
+
+---
+
+### FORC-TJ-011 — AW / Community-event
+
+| Fält | Värde |
+|------|-------|
+| **Tjänst** | AW och community-event |
+| **Beskrivning** | Sociala event för cowork-gäster och lokala |
+| **Målgrupp** | Cowork-gäster, lokalsamhälle |
+| **Status** | ⏳ Fas 1 — kräver pivot-person / cowork-värd |
+
+---
+
+### FORC-TJ-012 — Skolbesök
+
+| Fält | Värde |
+|------|-------|
+| **Tjänst** | Skolbesök / kompetensvisit |
+| **Beskrivning** | FORC besöker skola eller tar emot skolklass |
+| **Målgrupp** | Skolor och fritids i Kaxås och grannbyar |
+| **Status** | ⏳ Fas 1 — kräver myndig personal |

@@ -1,80 +1,69 @@
-# Prisma: Partners
+# Partnerregister — FORC
 
-> Vad "Partner" och "Relation" betyder i partnerkontexten.  
-> En partner är en extern part som FORC har ett ömsesidigt beroende till — inte en kund, inte en leverantör. Partners ger oss legitimitet, kapacitet eller räckvidd som vi inte kan bygga själva.
-
----
-
-## Nuvarande partners
-
-### Strategiska partners (hög ömsesidighet)
-
-| Partner | Vad de ger oss | Vad vi ger dem | Avtalsstatus | ADR |
-|---------|--------------|---------------|-------------|-----|
-| **Kaxås Bygdegårdsförening** | Legal hemvist, lokal, legitimitet i bygden | Hyreinkomst, bidragsunderlag, syfte och aktivitet | Hyreavtal + samarbetsintention | ADR-0010, ADR-0012 |
-| **FIRST / FLL Sverige** | Tävlingsformat, internationell legitimitet, material | Aktiv deltagare, spridning av programmet | Registrering + licensavgift | ADR-0004 |
-
-### Kunskaps- och inspirationspartners
-
-| Partner | Vad de ger oss | Vad vi ger dem | Avtalsstatus |
-|---------|--------------|---------------|-------------|
-| **Flite Test** | Format, pedagogik, material-ekosystem | Spridning av deras metodik | Informellt (community) |
-| **FLL-grannlag** (regionalt) | Benchmarking, coachning, tränings-spar | Detsamma | Informellt (nätverket) |
+Faktiska externa parter med kontakter och avtalsstatus.
 
 ---
 
-## Aspirationella partners (Fas 1–2)
+## Aktiva partners
 
-### Skolor och kommunal verksamhet
+### Kaxås Bygdegårdsförening
 
-| Partner | Vad de kan ge | Vad vi erbjuder | Fas-krav |
-|---------|-------------|----------------|---------|
-| Skolan i Kaxås | Tillgång till barn på skoltid, lokal legitimitet | Kompetensvisit, format att låna | Fas 1 (kräver myndig personal) |
-| Skolor i grannbyar | Utökad räckvidd | Kompetensvisit, resurs | Fas 1 |
-| Fritids (kommunal) | Strukturerat samarbete, finansiering | Programinnehåll | Fas 1–2 |
-| Kommunen | Bidrag, infrastruktur, exponering | Bidrag till kommunens ungdomsarbete | Fas 2 |
-
-### Näringsliv (ADR-0007, på parkingslistan)
-
-| Partner | Vad de kan ge | Vad vi erbjuder | Fas-krav |
-|---------|-------------|----------------|---------|
-| Lokalt/regionalt näringsliv | Sponsring, in-kind, mentorskap | Exponering, kompetensförsörjning | Fas 1 (väntar, parkingslistan) |
-| Tech-bolag med CSR-intresse | Ekonomiska resurser, utrustning | Synlighet, talangpipeline | Fas 2+ |
-
-### Finansiärer (ej partners, men beroenden)
-
-| Finansiär | Typ | Status |
-|-----------|-----|--------|
-| Arvsfonden | Projektbidrag | Prioriterad kanal (ADR-0013) |
-| MUCF | Projektbidrag | Alternativ kanal |
-| Region | Bidrag | Undersöks |
-| Kommunens föreningsstöd | Bidrag | Pågår? |
+| Fält | Värde |
+|------|-------|
+| **Typ** | Strategisk partner / legal hemvist |
+| **Kontaktperson** | _(fyll i — ordförande)_ |
+| **Telefon** | _(fyll i)_ |
+| **E-post** | _(fyll i)_ |
+| **Avtal** | Hyreavtal + löpande samarbete |
+| **Vad de ger oss** | Lokal, legal entitet, legitimitet i bygden |
+| **Vad vi ger dem** | Hyreinkomst, aktivitet, bidragsunderlag |
+| **Status** | ✅ Aktivt |
 
 ---
 
-## Partnerrelationens logik
+### FIRST Sverige / FLL
 
-```
-Hög ömsesidighet (strategisk partner):
-  FORC ↔ Bygdegård — vi behöver varandra
-  FORC ↔ FLL — vi är en del av deras rörelse
-
-Medel ömsesidighet (kunskapspartner):
-  FORC ← Flite Test — vi tar mer än vi ger
-  FORC ↔ Grannlag — ungefär jämlika
-
-Låg ömsesidighet initialt (byggnad krävs):
-  FORC → Skola — vi knackar på deras dörr
-  FORC → Näringsliv — vi säljer ett värde de ännu inte ser
-```
+| Fält | Värde |
+|------|-------|
+| **Typ** | Programpartner |
+| **Kontaktperson** | _(fyll i)_ |
+| **E-post** | _(fyll i)_ |
+| **Avtal** | Licensavtal / registrering per säsong |
+| **Vad de ger oss** | Tävlingsformat, material, internationell legitimitet |
+| **Vad vi ger dem** | Aktiv deltagare, spridning av programmet |
+| **Status** | ✅ Aktivt |
 
 ---
 
-## Beroenden in
+## Partners under uppbyggnad
 
-- **← Legalt**: Avtal kräver legal entitet som kan underteckna
-- **← Tjänster**: Vi kan bara erbjuda partners det vi faktiskt kan leverera
+### Skolan i Kaxås
 
-## Beroenden ut
+| Fält | Värde |
+|------|-------|
+| **Typ** | Samarbetspartner (utbildning) |
+| **Kontaktperson** | _(fyll i)_ |
+| **Telefon/e-post** | _(fyll i)_ |
+| **Vad vi erbjuder** | Kompetensvisit, lånbart format |
+| **Vad de kan ge** | Tillgång till barn på skoltid, legitimitet |
+| **Status** | ⏳ Fas 1 — ej formaliserat |
+| **Nästa steg** | _(boka möte)_ |
 
-- Partnerskap är inte blockerande för Fas 1 — de är *möjliggörande*. Prioritera rätt sekvens.
+---
+
+### Skolor i grannbyar
+
+| Skola | Kontakt | Status | Nästa steg |
+|-------|---------|--------|-----------|
+| _(fyll i)_ | | ⏳ Fas 1 | |
+
+---
+
+## Finansiärer (ej partners, men beroenden)
+
+| Finansiär | Typ | Kontakt | Status | Deadline |
+|-----------|-----|---------|--------|---------|
+| Arvsfonden | Projektbidrag | _(fyll i)_ | ❌ Ej ansökt | _(ta reda på)_ |
+| MUCF | Projektbidrag | _(fyll i)_ | ❌ Ej ansökt | |
+| Regionalt stöd | Bidrag | _(fyll i)_ | _(undersök)_ | |
+| Kommunens föreningsstöd | Bidrag | _(kommunens kontakt)_ | _(pågår?)_ | |

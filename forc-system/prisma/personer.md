@@ -1,74 +1,55 @@
-# Prisma: Personer
+# Personregister — FORC
 
-> Vad "Person" och "Relation" betyder i personkontexten.  
-> I denna prisma är en person en faktisk individ med sin historia, sina styrkor och sitt engagemang — inte en roll, inte ett avtal.  
-> Persondata är integritetskänslig. Förteckning hålls minimal och ändamålsenlig.
+Faktiska personer med roller, kontaktuppgifter och engagemang.
 
----
-
-## Principen om personkartläggning
-
-Denna fil ska inte vara ett register. Den beskriver *kategorier* av personer och vad vi vet om dem i termer av engagemang och potential. Personnamn hör hemma i privata system (Eriks telefon, föreningens medlemsregister), inte i öppna repo-filer.
+> ⚠️ Denna fil ligger i git. Lägg inte in känsliga uppgifter som personnummer eller lösenord. Namn, telefon och e-post för personer som aktivt arbetar i verksamheten är avsiktligt inkluderade.
 
 ---
 
-## Nuvarande personkategorier
+## Personal och funktionärer
 
-### Kärnan
-
-| Kategori | Antal | Engagemangsnivå | Notering |
-|----------|-------|----------------|---------|
-| Grundare/verksamhetsansvarig | 1 | 100% | Erik — enda anställda/avlönade |
-| Stamdeltagare (barn) | _(uppskatta)_ | Regelbunden | FLL-laget + övriga |
-| Stamföräldrar | _(uppskatta)_ | Stödjande | Följer med, hjälper ad hoc |
-| Cowork-gäster | _(uppskatta)_ | Regelbunden | Betalande, ej verksamhetsengagerade |
-
-### Potentiella pivot-kandidater
-
-| Kategori | Vad vi vet | Blockerande faktor |
-|----------|-----------|-------------------|
-| Ungdomar 18+ från Kaxås/grannbyar | Okänt — ej undersökt systematiskt | Saknar aktiv rekryteringsstrategi |
-| F.d. deltagare som blivit vuxna | Potentiell "hemkomst" — stark kulturpassa | Tidsbrist, karriär, boende |
-| Lärare/fritidspedagoger i närheten | Pedagogisk kompetens, förstår målgruppen | Professionell gräns, arbetstid |
-
-### Nätverket
-
-| Kategori | Vad de bidrar med | Relation |
-|----------|-----------------|---------|
-| Bygdegårdsföreningens styrelse | Legal och lokal legitimitet | Formell (föreningsmöte) |
-| FLL-nätverket (nationellt/nordiskt) | Tävling, coaching, benchmark | Professionellt |
-| Flite Test-community | Inspiration, material, format | Digitalt/globalt |
+| Namn | Roll(er) | Telefon | E-post | Belastningsregister | Anmärkning |
+|------|---------|---------|--------|-------------------|-----------|
+| Erik Obitz | Verksamhetsansvarig, Säkerhetsansvarig, Pivot-person (interim) | _(fyll i)_ | _(fyll i)_ | ✅ | Grundare |
+| _(pivot-person A)_ | Pivot-person, Cowork-värd | — | — | ❌ ej rekryterad | **Vakant — Fas 1-mål** |
+| _(pivot-person B)_ | Pivot-person | — | — | ❌ ej rekryterad | **Vakant — Fas 1-mål** |
 
 ---
 
-## Personkartans gap
+## Föreningens kontaktpersoner
 
-Personprismat är det tunnaste. Det saknas:
-
-1. **En systematisk bild av vem som finns i närmiljön** som potentiellt vill och kan bidra
-2. **En identifierad pivot-kandidat** (Fas 1 blockeras utan detta)
-3. **En kommunikationskanal** till föräldranätverket som fungerar även utan Erik som nod
-
----
-
-## Vad "rätt person" för pivot-rollen innebär
-
-Inte den tekniskt kunnigaste — utan den som:
-- Genuint tycker om att vara med barn
-- Kan följa en SOP utan att behöva improvisera allt
-- Är myndig (18+) och tillgänglig under terminerna
-- Har tålamod för byråkratin (anställning, belastningsregister)
-- Finns i närheten eller kan ta sig dit
-
-Att hitta denna person är Eriks enda icke-delegerbara rekryteringsuppgift under Fas 1.
+| Namn | Funktion | Telefon | E-post | Notering |
+|------|---------|---------|--------|---------|
+| _(ordförande)_ | Bygdegårdsföreningens ordförande | _(fyll i)_ | _(fyll i)_ | Formell kontakt |
+| _(kassör)_ | Kassör | _(fyll i)_ | _(fyll i)_ | Ekonomiansvarig (delat) |
 
 ---
 
-## Beroenden in
+## Volontärer och junior ledare
 
-- **← Legalt**: Anställning kräver fungerande juridisk struktur
-- **← Roller**: Personlistans syfte är att fylla vakanta roller
+| Namn | Ålder | Roll | Kontakt | Notering |
+|------|-------|------|---------|---------|
+| _(fyll i)_ | | Junior ledare | | |
 
-## Beroenden ut
+---
 
-- **→ Roller**: En person fyller en roll och möjliggör därmed allt rollen möjliggör
+## Cowork-gäster
+
+| Namn | Företag/roll | Kontakt | Startdatum | Notering |
+|------|------------|---------|-----------|---------|
+| _(fyll i)_ | | | | |
+
+---
+
+## Aktiva deltagare (barn)
+
+Barnregister med kontaktuppgifter till vårdnadshavare hanteras separat och delas ej i detta repo.  
+Referens: _(var finns deltagarregistret?)_
+
+---
+
+## Potentiella pivot-kandidater (pipeline)
+
+| Namn | Kontakt | Status | Nästa steg |
+|------|---------|--------|-----------|
+| _(fyll i)_ | | Ej kontaktad | |

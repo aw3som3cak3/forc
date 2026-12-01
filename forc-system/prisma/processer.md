@@ -1,71 +1,40 @@
-# Prisma: Processer
+# Processregister — FORC
 
-> Vad "Aktivitet" och "Genomförande" betyder i processkontexten.  
-> En process är ett repeterbart steg-för-steg som kan köras av rätt roll med rätt verktyg — utan att fråga Erik.  
-> Processer lever i `sop/`-mappen när de är dokumenterade.
-
----
-
-## Processkategorier
-
-### Kärnprocesser (direkt verksamhet)
-
-| Process | Beskrivning | Roll som kräver | SOP-status |
-|---------|------------|----------------|-----------|
-| **Kärntillträff — robot** | FLL Explorer/Challenge, combat-robots | Pivot-person eller Erik | ❌ Ej skriven |
-| **Kärntillträff — flyg** | Foam board-byggande och flygning | Pivot-person eller Erik | ❌ Ej skriven |
-| **Drop-in** | Obokat tillträde, öppet format | Pivot-person (obligatoriskt) | ❌ Ej skriven |
-| **Skolbesök** | FORC åker ut eller tar emot klass | Pivot-person (myndig) | ❌ Ej skriven |
-
-### Stödprocesser (möjliggör kärnprocesserna)
-
-| Process | Beskrivning | Roll som kräver | SOP-status |
-|---------|------------|----------------|-----------|
-| **Säkerhetsrond** | Genomförs inför varje tillfälle (ADR-0011 §5) | Säkerhetsansvarig | ⚠️ Checklista finns, ej formell SOP |
-| **LiPo-hantering** | Laddning, förvaring, kassering | Certifierad (körkortsmodellen) | ❌ Ej skriven |
-| **Öppning och stängning** | Lokal redo för aktivitet, lokal säkrad efteråt | Pivot-person | ❌ Ej skriven |
-| **Onboarding ny medarbetare** | Från kontrakt till självständigt arbete | Verksamhetsansvarig | ❌ Ej skriven |
-
-### Affärsprocesser (finansiering och drift)
-
-| Process | Beskrivning | Roll som kräver | SOP-status |
-|---------|------------|----------------|-----------|
-| **AW-genomförande** | Cowork-event, planering till avslut | Pivot-person (cowork-värd) | ❌ Ej skriven |
-| **Cowork-öppning** | Daglig förberedelse för cowork-gäster | Cowork-värd | ❌ Ej skriven |
-| **Bidragsansökan** | Från finansiär-research till inskickat | Verksamhetsansvarig + ekonomiansvarig | ❌ Ej skriven |
-| **Terminsplanering** | Sätta schema, format och mål för terminen | Verksamhetsansvarig | ❌ Ej skriven |
-| **Terminsrapport** | Dokumentera utfall mot acceptanskriterier (ADR-0013) | Verksamhetsansvarig | ❌ Ej skriven |
+Varje process är en SOP — ett dokumenterat, repeterbart steg-för-steg för hur en tjänst levereras.  
+SOP-filer finns i `../sop/`. En process utan SOP-fil existerar ännu bara som praxis (i Eriks huvud).
 
 ---
 
-## Nuläge: alla processer körs av Erik ur minnet
+## Aktiva processer
 
-Nollprocesser är formellt dokumenterade. Det innebär att:
-- Om Erik är sjuk stannar verksamheten
-- Ingen annan kan onboardas på ett repeterbart sätt
-- Kvaliteten varierar med Eriks dagsform och energi, inte med systemet
+| Process-ID | Namn | Levererar tjänst | SOP-fil | Testad utan Erik | Senast uppdaterad |
+|-----------|------|-----------------|---------|-----------------|------------------|
+| FORC-P-001 | Säkerhetsrond | Alla tillfällen | _(saknas)_ | Nej | — |
+| FORC-P-002 | LiPo-hantering | TJ-001, TJ-002 | _(saknas)_ | Nej | — |
+| FORC-P-003 | Öppning och stängning | Alla tillfällen | _(saknas)_ | Nej | — |
+| FORC-P-004 | Kärntillträff Robot | TJ-001 | _(saknas)_ | Nej | — |
+| FORC-P-005 | Kärntillträff Flyg | TJ-002 | _(saknas)_ | Nej | — |
+| FORC-P-006 | FLL-träning | TJ-003 | _(saknas)_ | Nej | — |
+| FORC-P-007 | Cowork-öppning | TJ-004 | _(saknas)_ | Nej | — |
 
-**Fas 1:s primära leverabel är att fylla minst 3 rader i ovan-tabellen med ✅.**
+## Processer under utveckling (Fas 1)
+
+| Process-ID | Namn | Levererar tjänst | Status |
+|-----------|------|-----------------|--------|
+| FORC-P-010 | Drop-in-genomförande | TJ-010 | Väntar på pivot-person |
+| FORC-P-011 | AW-genomförande | TJ-011 | Väntar på pivot-person |
+| FORC-P-012 | Skolbesök | TJ-012 | Väntar på myndig personal |
+| FORC-P-013 | Onboarding ny medarbetare | Internt | Fas 1-leverabel |
+| FORC-P-014 | Bidragsansökan | Internt | Fas 1-leverabel |
+| FORC-P-015 | Terminsplanering | Internt | Fas 1-leverabel |
 
 ---
 
-## Prioritetsordning för SOP-skapande
+## Hur man skapar en ny SOP
 
-1. **Säkerhetsrond** — gäller från idag, oavsett projekt (ADR-0011)
-2. **LiPo-hantering** — säkerhetskritisk, hög risk
-3. **Öppning och stängning** — grundförutsättning för allt annat
-4. **Kärntillträff — robot** — kärnverksamheten
-5. **Kärntillträff — flyg** — kärnverksamheten
-6. **Drop-in** — Fas 1-acceptanskriterium
-
----
-
-## Beroenden in
-
-- **← Roller**: En process kan inte köras utan att rätt roll är bemannad
-- **← Verktyg**: En process kan inte köras utan att rätt verktyg finns och är i skick
-
-## Beroenden ut
-
-- **→ Tjänster**: Utan dokumenterad process kan ingen tjänst levereras repeterbart
-- **→ Roller**: SOP:ar definierar vad varje roll faktiskt gör i praktiken
+1. Kopiera mallen från `../sop/README.md`
+2. Namnge filen `sop-[aktivitet]-v1.md`
+3. Fyll i alla avsnitt (förutsättningar, steg-för-steg, säkerhetsmoment, eskalering)
+4. Testa med en icke-Erik-person
+5. Uppdatera "Testad utan Erik"-kolumnen ovan
+6. Uppdatera versionen i SOP-filen om du ändrar något väsentligt

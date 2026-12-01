@@ -1,80 +1,57 @@
-# Prisma: Verktyg
+# Inventarium — FORC
 
-> Vad "Utrustning" och "System" betyder i verktygskontexten.  
-> Ett verktyg är allt som behövs för att genomföra en process — fysisk utrustning, programvara, lokaler, kommunikationskanaler.
-
----
-
-## Fysiska verktyg
-
-### FLL och robotik
-
-| Verktyg | Vad det används till | Kräver körkort | Underhållsansvar |
-|---------|---------------------|---------------|-----------------|
-| FLL Explorer-kit | Grundläggande bygge för yngre | Nej | Erik |
-| FLL Challenge-kit | Tävlingsförberedelse | Nej | Erik |
-| Combat-robot-material | Combat robots-projekt | Ja (ADR-0004) | Erik |
-| Verktyg (skruvmejslar, lödning mm) | Bygge och underhåll | Ja (lödning) | Erik |
-
-### Flyg
-
-| Verktyg | Vad det används till | Kräver körkort | Underhållsansvar |
-|---------|---------------------|---------------|-----------------|
-| Foam board + material | Flite Test-bygge | Nej | Erik |
-| LiPo-batterier | Framdrivning | **Ja — säkerhetskritiskt** | Erik |
-| Laddare (balancers) | LiPo-laddning | Ja | Erik |
-| Brandskyddspåse (LiPo) | Säker laddning och förvaring | Obligatorisk | Erik |
-| Motorer, ESC, reglage | Framdrivning | Ja | Erik |
-
-### Lokal och infrastruktur
-
-| Verktyg | Vad det används till | Status |
-|---------|---------------------|--------|
-| FORC-lokalen (Bygdegården) | All verksamhet | Aktiv, hyreavtal |
-| Cowork-arbetsplatser | Cowork-gäster | Aktiva (1 plats ledig) |
-| Internet | Cowork + verksamhet | Aktiv |
-| Projektor/display | Presentationer, workshops | Okänt — verifiera |
+Faktiska verktyg och material tillgängliga i FORC-lokalen.  
+Uppdateras vid inköp, kassering eller flytt.
 
 ---
 
-## Digitala verktyg och system
+## Robotik och elektronik
 
-| Verktyg | Vad det används till | Status |
-|---------|---------------------|--------|
-| **forc-system/** | Operativt system (detta repo) | Aktivt — underhålls av Erik |
-| **docs/adr/** | Designbeslut och arkitektur | Aktivt |
-| Kommunikationskanal (okänd) | Kontakt med föräldrar/deltagare | Okänt — specificera |
-| Kalender/bokning | Terminsschema, cowork | Okänt — specificera |
-| Bidragsplattform | Arvsfonden, MUCF, etc. | Ej aktivt ännu |
-
----
-
-## Körkortsmodellen
-
-Verktyg som kräver körkort ska dokumenteras i en körkortsmatris. Principen (ADR-0004): kompetens ska kunna visas, inte bara påstås.
-
-| Verktygskategori | Körkortsnivå | Vem kan utfärda |
-|-----------------|-------------|----------------|
-| Handverktyg (skruvmejsel, borrmaskin) | Grundnivå — visad genomgång | Pivot-person eller Erik |
-| LiPo-hantering | Obligatorisk genomgång + quiz | Erik (tills rutin finns) |
-| Lödning | Praktisk prov | Erik |
-| Combat-robot-aktivitet | Strukturerad onboarding | Erik |
+| ID | Artikel | Antal | Skick | Plats i lokalen | Körkort krävs | Notering |
+|----|---------|-------|-------|----------------|--------------|---------|
+| VK-001 | Lego Spike Prime-kit | _(fyll i)_ | _(fyll i)_ | _(fyll i)_ | Nej | FLL Challenge |
+| VK-002 | Lego Mindstorms EV3 | _(fyll i)_ | _(fyll i)_ | _(fyll i)_ | Nej | |
+| VK-003 | Combat robot-material (ej monterat) | _(fyll i)_ | _(fyll i)_ | _(fyll i)_ | Ja | |
+| VK-004 | Lödstation | _(fyll i)_ | _(fyll i)_ | _(fyll i)_ | Ja | |
+| VK-005 | Handverktyg (sortiment) | _(fyll i)_ | _(fyll i)_ | _(fyll i)_ | Grundnivå | Skruvmejslar, tänger mm |
 
 ---
 
-## Saknade verktyg för Fas 1
+## Flyg
 
-- [ ] Dokumenterat verktygsinventarium (vad finns, skick, underhållsintervall)
-- [ ] LiPo-SOP (hänger på processer-prismat)
-- [ ] Bokning-/kalenderverktyg för cowork och träffar
-- [ ] Kommunikationskanal formaliserad (Messenger-grupp? Mejllista? App?)
+| ID | Artikel | Antal | Skick | Plats i lokalen | Körkort krävs | Notering |
+|----|---------|-------|-------|----------------|--------------|---------|
+| VF-001 | Foam board (ark) | _(fyll i)_ | — | _(fyll i)_ | Nej | Flite Test-material |
+| VF-002 | LiPo-batterier (sortiment) | _(fyll i)_ | _(fyll i)_ | Brandskyddshylla | **Ja** | Säkerhetskritiskt |
+| VF-003 | Balancer-laddare | _(fyll i)_ | _(fyll i)_ | _(fyll i)_ | **Ja** | |
+| VF-004 | Brandskyddspåse (LiPo) | _(fyll i)_ | — | _(fyll i)_ | — | Obligatorisk vid laddning |
+| VF-005 | Motorer (sortiment) | _(fyll i)_ | _(fyll i)_ | _(fyll i)_ | Ja | |
+| VF-006 | ESC och reglage | _(fyll i)_ | _(fyll i)_ | _(fyll i)_ | Ja | |
 
 ---
 
-## Beroenden in
+## Lokal och infrastruktur
 
-- **← Legalt**: Försäkringen måste täcka verktygen och aktiviteterna (combat, LiPo, flyg)
+| ID | Artikel | Status | Notering |
+|----|---------|--------|---------|
+| VI-001 | FORC-lokalen (Bygdegården) | Aktiv | Hyreavtal med Bygdegårdsföreningen |
+| VI-002 | Cowork-arbetsplatser | Aktiv | _(fyll i antal)_ platser, varav _(fyll i)_ lediga |
+| VI-003 | Internet/wifi | Aktiv | _(leverantör och hastighet)_ |
+| VI-004 | Projektor / display | _(fyll i)_ | _(verifiera)_ |
+| VI-005 | Whiteboard | _(fyll i)_ | |
 
-## Beroenden ut
+---
 
-- **→ Processer**: En process kan inte köras utan att rätt verktyg finns, är i skick och att rätt person har körkortet
+## Senast inventerat
+
+Datum: _(ej gjort)_  
+Utfört av: —
+
+---
+
+## Att inventera / verifiera
+
+- [ ] Komplett inventering av allt i lokalen
+- [ ] LiPo-batterier: antal, typ, kapacitet, skick
+- [ ] Cowork-platser: exakt antal och vad som ingår
+- [ ] Försäkringsstatus: vad täcks (combat, LiPo, flyg inomhus)?
