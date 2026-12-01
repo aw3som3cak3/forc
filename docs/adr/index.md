@@ -32,3 +32,4 @@ Se även [Arkitekturprinciper](principles.md) (P1–P7) som ADR:erna refererar t
 | [ADR-0010](0010-styrning-och-finansiering.md) | Styrning och finansiering | Accepted | 👥 | P6, P9 | 2026-11-30 |
 | [ADR-0011](0011-sakerhet-och-barnskydd.md) | Säkerhet och barnskydd | Accepted | 👥 | P9 | 2026-11-30 |
 | [ADR-0012](0012-forc-och-bygdegarden-som-gemensamt-projekt.md) | FORC och bygdegården som gemensamt projekt | Accepted | 🏔️ | P1, P4, P8 | 2026-12-01 |
+| [ADR-0013](0013-kritisk-formaga-och-sekvens.md) | Kritisk förmåga och sekvens | Accepted | 👥 | P6, P9 | 2026-12-01 |
