@@ -1,0 +1,10 @@
+{
+  "defaultViewMode": "preview",
+  "newFileLocation": "current",
+  "newFileFolderPath": "",
+  "attachmentFolderPath": "assets",
+  "templatesFolderPath": "prisma/templates",
+  "showInlineTitle": true,
+  "showRibbonButtons": true,
+  "useMarkdownLinks": false
+}
