@@ -45,6 +45,8 @@
 **Vad de behöver från FORC:** Inspiration, konkreta format att låna, och enkla trösklar in.
 **Vad FORC behöver från dem:** Access till barn och skolors ytor, och legitimitet.
 
+→ Fullständig profil: [personas/larare-fritidspedagoger.md](personas/larare-fritidspedagoger.md)
+
 ---
 
 ## Bygdegårdsföreningen / styrelse
