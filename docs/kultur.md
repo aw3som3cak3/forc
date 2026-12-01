@@ -17,6 +17,24 @@ Det är gratis för barn — för att de som behöver det mest inte ska lämnas 
 
 ---
 
+## Tredje platsen
+
+Sociologen Ray Oldenburg myntade begreppet *den tredje platsen* för den informella samlingspunkten som inte är hemmet och inte är jobbet eller skolan — kaféet, biblioteket, puben, lekplatsen. Platsen man väljer att vara på, för att man faktiskt vill vara där.
+
+Det är vad FORC är tänkt att vara — men för flera grupper på en gång, på olika sätt:
+
+**För barn** är FORC en tredje plats bortom familjen och skolan. De väljer att vara där. Ingen skyldighet, inga betyg. Det är avgörande: en plats man väljer kan man lämna, och därför kan man vara på riktigt när man är där.
+
+**För föräldrar** är det en tredje plats som inte är jobb och inte är familj — men som ändå kan inkludera familjen. En plats att vara vuxen i sällskap med sitt barn, och i sällskap med andra vuxna som delar något verkligt.
+
+**För lärare och fritidspedagoger** är det platsen där de möter *fler som dem* — kollegor som tror på samma saker och får bekräftelse på att det faktiskt fungerar.
+
+**För byn** är det bygdegårdens ursprungliga syfte: platsen utanför hemmet och kyrkan där byn samlas, delar kompetens och skapar gemenskap. Det är vad bygdegårdar alltid var tänkta att vara — och FORC är ett svar på frågan vad en bygdegård ska vara till för idag. Se ADR-0012.
+
+Tredje platsen uppstår inte genom att man bestämmer att den ska finnas. Den uppstår när byggnaden är en plats folk faktiskt vill vara på.
+
+---
+
 ## Tonen
 
 FORC är inte skolan. Det är en ständigt positiv, lagom allvarlig, gärna lite fånig stämning som öppnar för skratt. Det är inte en slump — det är ett aktivt val som kräver att ledare modellerar tonen.
