@@ -33,7 +33,9 @@ Rutinen dokumenteras i FORC:s SOP-system (ADR-0010) och är ett krav från dag e
 - Nödkontakter är kända och postade i lokalen
 - De farligaste momenten (LiPo-laddning under pågående aktivitet, combat med publik) genomförs inte vid ensamarbete om det kan undvikas
 
-Detta är en öppen, dokumenterad risk. Den accepteras inte som permanent lösning — den accepteras som nuläge i väntan på att projektet löser den strukturellt.
+**Viktigt: dessa åtgärder adresserar olycksrisken — inte anklagningsrisken.** Tvåvuxenregeln skyddar den enskilde vuxne mot ogrundade anklagelser; det skyddet kräver ett vittne i rummet, inte en förälder som kan anlända om 2–5 minuter. Nulägets mitigation hjälper alltså om ett barn skadar sig, men inte om en anklagan uppstår.
+
+Båda riskerna är öppna och dokumenterade. De accepteras inte som permanent lösning — de accepteras som nuläge i väntan på att projektet löser dem strukturellt.
 
 **Konsekvens för projektet:** Det första anställningsprojektet bör finansiera *två* ungdomar, inte en. En ensam ungdom i verksamheten är samma problem som idag — de kan vara sjuka, sluta, och de bör inte ensamma ha ansvar för barn. Två ger redundans och uppfyller normen. Argumentet är starkt i bidragsansökningar: "Vi behöver täckning för två för att en ensam är precis det vi försöker lösa."
 

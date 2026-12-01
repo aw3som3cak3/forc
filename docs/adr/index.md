@@ -4,6 +4,8 @@ Alla arkitektoniska beslut för Kaxås Flyg- och Robotcenter. Beslut tas aldrig 
 
 Se även [Arkitekturprinciper](principles.md) (P1–P7) som ADR:erna refererar till.
 
+> **Designbeslut vs. föreningsbeslut.** ADR:erna är designbeslut — de dokumenterar vad vi tror är rätt inriktning och varför. För att ett beslut ska genomföras krävs ett formellt föreningsbeslut (ordinarie eller extra föreningsmöte). ADR "Accepted" betyder att designen är genomtänkt och sammanhängande, inte att föreningen har röstat om det.
+
 ## Kategorier
 
 | Symbol | Kategori |
@@ -29,3 +31,4 @@ Se även [Arkitekturprinciper](principles.md) (P1–P7) som ADR:erna refererar t
 | [ADR-0009](0009-samverkan-och-utariktad-verksamhet.md) | Samverkan och utåtriktad verksamhet | Proposed | 🌍 | P3, P6, P7, P9, P10 | 2026-11-30 |
 | [ADR-0010](0010-styrning-och-finansiering.md) | Styrning och finansiering | Accepted | 👥 | P6, P9 | 2026-11-30 |
 | [ADR-0011](0011-sakerhet-och-barnskydd.md) | Säkerhet och barnskydd | Accepted | 👥 | P9 | 2026-11-30 |
+| [ADR-0012](0012-forc-och-bygdegarden-som-gemensamt-projekt.md) | FORC och bygdegården som gemensamt projekt | Accepted | 🏔️ | P1, P4, P8 | 2026-12-01 |

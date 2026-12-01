@@ -106,6 +106,21 @@ Erik avlönas inte och behöver inte avlönas i nuläget. Hans tid är en legiti
 
 Bygdemedel är bevisad kanal för bygdegården. Arvsfonden och MUCF kräver mer arbete men ger större belopp och täcker just personalförstärkning i ungdomsverksamhet.
 
+### 9. Beläggningstrappa — vad olika bemanningsnivåer möjliggör
+
+Tabellen nedan är illustrativ, inte kalibrerad. Timmarna är riktmärken för resonemanget; de stämmer av mot verklig erfarenhet efter varje termin. Målbilden är ett team om fyra personer plus Erik — inte fyra på plats samtidigt, utan fyra i rotation för att skapa redundans och uppfylla tvåvuxenregeln konsekvent.
+
+| Fas | Träffar | Drop-in | Cowork-drift | Utåtriktat | Tvåvuxenregel |
+|-----|---------|---------|-------------|-----------|--------------|
+| **Fas 0** — Erik ensam | Beroende av Erik | Nej | Nej | Nej | Öppen risk |
+| **Fas 1** — 2 pers, lägre timmar | 1–2/v, kan täckas utan Erik | Begränsad | Enkel städning | Nej | Möjlig, inte garanterad |
+| **Fas 2** — 2 pers, fler timmar | 2/v | Regelbunden | Kan köra enklare AW | Enstaka | Norm uppfyllbar |
+| **Fas 3** — Team 4 + Erik | 3+/v valfri dag | Flera dagar/v | AWs och event | Regelbunden | Konsekvent uppfylld |
+
+**Fas 1** = målet för Projekt 1 — startar rörelsemaskinen och bryter nyckelpersonsberoendet delvis.  
+**Fas 3** = det robusta tillståndet — Fas 1 är startmotorn, inte slutmålet.  
+**Cowork-drift** = drift av cowork-ytan, AWs och underhåll (win-win-win-modellen: FORC-personal kör dessa → fler timmar, nöjdare gäster, stärkt finansiering).
+
 ## Motivering
 
 Den tvålagersmodellen med sekvens speglar hur liknande organisationer (Tekniska museet, kulturföreningar, idrottsföreningar med externa satsningar) faktiskt fungerar: en stabil bas av reguljära intäkter, kompletterad med projektbidrag för varje kapacitetshöjning.
