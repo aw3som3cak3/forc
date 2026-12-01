@@ -30,6 +30,8 @@
 **Vad de behöver från FORC:** Trygghet, tydlighet om vad barnet gör, och stolthet.
 **Vad FORC behöver från dem:** Tillit, transporter, och i bästa fall: tid och pengar.
 
+→ Fullständig profil: [personas/foräldrar.md](personas/foräldrar.md)
+
 ---
 
 ## Lärare och fritidspedagoger
