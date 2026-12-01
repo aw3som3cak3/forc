@@ -124,12 +124,39 @@
 
 ---
 
-## Unga vuxna (18–25) / alumni
+## Unga vuxna / pivotgruppen
 
-- Pivotgruppen i ADR-0006 — FORC:s mest strategiska anställning.
-- Finns delvis redan i verksamheten som äldre deltagare.
-- Avfolkningsbyn: de som lämnar kan inte anställas. De som stannar (eller kan lockas stanna) är nyckeln.
-- Deras första jobb hos FORC kan forma lojaliteten för decennier (ADR-0006 beslut 4).
+Inte en homogen grupp — rymmer flera delprofiler med delvis olika behov och möjligheter.
+
+### 18-åringen på gymnasiet (sweet spot)
+
+- Myndig nog att vara arbetsledare för minderåriga (Arbetsmiljöverket-krav, se kultur.md).
+- Tillräckligt nära de yngre deltagarnas värld för att vara trovärdig förebild — inte en "gammal vuxen".
+- Kan potentiellt stanna ett till tre år efter studenten och skapa kontinuitet.
+- Delar populärkultur och trender med deltagarna — viktig kvalitet för att hålla verksamheten levande.
+
+### Vad de behöver från FORC
+
+- Meningsfull sysselsättning i en by med begränsat utbud — FORC kan vara skälet att stanna ett par år längre.
+- En roll med äkta ansvar och äkta lön — inte volontärarbete i ny förpackning.
+- Ledarskapsutbildning och verklig erfarenhet av att leda — inte bara utföra.
+- En väg framåt: FORC hjälper aktivt den unge vuxne att se och söka utbildning (KY, universitet) parallellt med anställningen. Att ha jobbat med robotik, flyg och ungdomsledarskap är meritgivande.
+- Möjlighet att vara med och forma verksamheten — co-creator, inte bara utförare.
+
+### Timproblemet och bygdegård-lösningen
+
+FORC ensamt kan sällan erbjuda tillräckliga timmar för ett heltidsjobb. Lösningen är att rollen är förankrad i hela Kaxås-ekosystemet: FORC-sessioner + bar på event + kassa + underhåll av bygdegård = 15–20 h/vecka, vilket är ett jobb man faktiskt kan ha. Det kräver koordination med bygdegårdsföreningen — som är samma organisation (ADR-0010).
+
+### Universitets- och KY-spåret (riktning, inte beslut)
+
+Möjliga former utan att låsa sig: LIA-plats (lärande i arbete) för KY-studenter i automation eller mekatronik, praktikplats för lärarstudenter med teknikinriktning, eller att FORC aktivt stödjer den unge vuxne att söka och finansiera studier parallellt. Inget formellt samarbete ännu — men en riktning att pröva.
+
+### Vad FORC behöver från dem
+
+- Myndig närvaro som möjliggör junior ledare-systemet.
+- Kulturell antenn — de förstår vad som är genuint intressant för barn och ungdomar just nu bättre än någon annan vuxen i rummet.
+- Kontinuitet — varje person som stannar mer än en termin minskar nyckelpersonsberoendet.
+- SOP-skapande som leverabel i det första projektet (ADR-0010).
 
 ---
 

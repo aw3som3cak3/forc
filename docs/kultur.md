@@ -84,5 +84,29 @@ Träning är formaliserad och certifieringsbaserad. Säkerhet är obligatoriskt 
 **Realistisk reliabilitetsmodell.**
 En 15-åring har inte internaliserat att schemalagd = måste dyka upp, eller att sjukdom = ringa och anmäla. Det är inte lättja — det är att de håller på att lära sig vad professionella skyldigheter innebär. Systemet byggs med den verkligheten inbakad: redundans i bemanningen, tydliga rutiner för vad som händer när någon uteblir. Förhoppningen om vuxen reliabilitet från en 16-åring är inte en strategi — det är en planerad besvikelse.
 
-**Junior ledare förutsätter pivotgruppen.**
+**Junior ledare förutsätter pivotgruppen (myndiga, 18+).**
 Minderåriga som arbetar kräver en myndig arbetsledare med faktisk närvaro och ansvar — det är ett krav från Arbetsmiljöverket, inte bara god praxis. Det innebär att junior ledare-systemet inte kan driftsättas förrän det finns en myndig person (18+) på plats som kan ta det ansvaret. Junior ledare är nästa steg i kedjan — men steget dessförinnan måste vara taget först. Det är ytterligare ett skäl till att det första projektet finansierar en myndig person, inte en under 18.
+
+---
+
+## Målgrupp: pivotgruppen (myndiga, 18+)
+
+Den mest strategiska anställningen i FORC — och den som låser upp allt annat.
+
+### Co-creator, inte bara utförare
+
+Pivotgruppen förstår vad som är genuint intressant för barn och ungdomar just nu bättre än någon annan vuxen i rummet. De delar populärkultur, trender och referensramar med deltagarna på ett sätt som Erik eller andra äldre vuxna aldrig kan. Det är inte en trevlig bonus — det är en kritisk funktion.
+
+Om pivotgruppen bara är utförare av Eriks vision tappar man det. Om de är med och designar verksamheten — vilka format, vilket kulturellt tonläge, vilka nya aktiviteter som pekar mot kärnan — är de investerade på ett helt annat sätt och verksamheten håller sig levande på egna meriter.
+
+Konkret: de är med i planering av nya träffar och terminer, de kan föreslå och testa nya format, deras reaktion på en idé väger tungt. *"Skulle du tycka att det här var coolt när du var 10?"* är en fråga de kan svara på med trovärdighet.
+
+### Ledarskapsutbildning som del av rollen
+
+Rollen är inte bara att utföra — det är att leda. Det kräver faktisk utbildning i ledarskap: hur ger man feedback till ett barn, hur hanterar man en konflikt i gruppen, hur ger man instruktioner som faktiskt följs? Det är inte självklart, och det kan inte förutsättas.
+
+Ledarskapsutbildningen är en investering som är meritgivande långt bortom FORC. Att ha lett ungdomsverksamhet, hanterat gruppdynamik och arbetat med barnsäkerhet är konkurrenskraftigt i en jobbansökan och i högskoleantagning.
+
+### Vägen framåt synliggörs aktivt
+
+FORC hjälper aktivt den unge vuxne att se vart rollen kan leda: KY i automation eller mekatronik, lärarutbildning med teknikinriktning, ingenjörsutbildning. Anställningen är inte ett substitut för studier — den är en merit och en brygga. Att ha byggt och lett FORC-verksamhet är något att visa upp.
