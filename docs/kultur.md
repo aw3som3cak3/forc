@@ -83,3 +83,6 @@ Träning är formaliserad och certifieringsbaserad. Säkerhet är obligatoriskt 
 
 **Realistisk reliabilitetsmodell.**
 En 15-åring har inte internaliserat att schemalagd = måste dyka upp, eller att sjukdom = ringa och anmäla. Det är inte lättja — det är att de håller på att lära sig vad professionella skyldigheter innebär. Systemet byggs med den verkligheten inbakad: redundans i bemanningen, tydliga rutiner för vad som händer när någon uteblir. Förhoppningen om vuxen reliabilitet från en 16-åring är inte en strategi — det är en planerad besvikelse.
+
+**Junior ledare förutsätter pivotgruppen.**
+Minderåriga som arbetar kräver en myndig arbetsledare med faktisk närvaro och ansvar — det är ett krav från Arbetsmiljöverket, inte bara god praxis. Det innebär att junior ledare-systemet inte kan driftsättas förrän det finns en myndig person (18+) på plats som kan ta det ansvaret. Junior ledare är nästa steg i kedjan — men steget dessförinnan måste vara taget först. Det är ytterligare ett skäl till att det första projektet finansierar en myndig person, inte en under 18.
