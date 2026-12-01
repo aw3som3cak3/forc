@@ -110,3 +110,11 @@ Ledarskapsutbildningen är en investering som är meritgivande långt bortom FOR
 ### Vägen framåt synliggörs aktivt
 
 FORC hjälper aktivt den unge vuxne att se vart rollen kan leda: KY i automation eller mekatronik, lärarutbildning med teknikinriktning, ingenjörsutbildning. Anställningen är inte ett substitut för studier — den är en merit och en brygga. Att ha byggt och lett FORC-verksamhet är något att visa upp.
+
+---
+
+## Cowork-deltagare — en not om rollerna
+
+Cowork-deltagare är kunder, inte samarbetspartners eller volontärer. De ska aldrig behöva bry sig om att FORC finns. Det är avgörande att aldrig blanda ihop rollerna — att förvänta sig engagemang från cowork-deltagare underminerar både coworken och FORC.
+
+Det som gör deras närvaro värdefull för FORC är precis att den är oberoende: de är i lokalen för sin egen skull. En vuxen som jobbar vid ett bord bredvid barnens robot-session är där för att hen behöver jobba — inte för att hen ställer upp. Det är äkta närvaro (P4) och det kan inte köpas, arrangeras eller begäras. Det uppstår när bygdegården är en plats folk faktiskt vill vara på.
