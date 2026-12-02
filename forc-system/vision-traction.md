@@ -64,12 +64,16 @@
 ---
 
 ### 1-årsplanen
-*2027 — vad måste vara sant för att vi ska vara på rätt spår?*
+*2027 — vi går från Team till Klubb (ADR-0014)*
 
+Klubb är nådd när:
+
+- [ ] Minst en myndig ungdomsledare är aktiv och kan hålla en kärntillträff utan Erik
+- [ ] Schemalagda drop-in-eftermiddagar körs minst en gång i veckan
+- [ ] Enkel ekonomiuppföljning finns och kan läsas utan att störa kassören
+- [ ] Gameparty och LAN är återkommande aktiviteter som når 13–15-åringen
 - [ ] Projektansökan inskickad (Arvsfonden eller region)
-- [ ] Minst en myndig person involverad i förberedelsen av Fas 1
 - [ ] In-kind-kalkyl för Erik dokumenterad
-- [ ] Bas-SOP för minst en kärntillträff skriven
 
 ---
 

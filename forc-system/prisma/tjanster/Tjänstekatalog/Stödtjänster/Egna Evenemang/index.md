@@ -9,3 +9,4 @@ tags: [stöd, event, katalog]
 | Tjänst | Status |
 |--------|--------|
 | [[Gameparty\|Gameparty]] | ✅ Aktiv |
+| [[LAN\|LAN]] | ✅ Aktiv |
