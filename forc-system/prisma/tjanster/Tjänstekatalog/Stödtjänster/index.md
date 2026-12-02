@@ -8,10 +8,9 @@ tags: [stöd, katalog]
 
 | Tjänst | Status |
 |--------|--------|
-| Pappstation | ⏳ Pipeline |
-| Plaststation | ⏳ Pipeline |
 | [[Mekanikstation/index\|Mekanikstation]] | ✅ Aktiv |
-| Textil | ⏳ Pipeline |
 | [[Elektronik/index\|Elektronik]] | ✅ Aktiv |
 | [[Datorkunskap-Programmering/index\|Datorkunskap / Programmering]] | ⚠️ Delvis aktiv |
 | [[Egna Evenemang/index\|Egna Evenemang]] | ✅ Aktiv |
+
+Under design: [[../../../Pipeline - Tjänstekatalog/Stödtjänster/index|Stödtjänster Pipeline →]]

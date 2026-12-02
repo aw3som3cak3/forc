@@ -9,4 +9,5 @@ tags: [cowork, katalog]
 | Tjänst | Status |
 |--------|--------|
 | [[Personlig arbetsplats/index\|Personlig arbetsplats]] | ✅ Aktiv |
-| [[Event/index\|Event]] | ⏳ Pipeline |
+
+Under design: [[../../../Pipeline - Tjänstekatalog/CoWork/index|CoWork Pipeline →]]
