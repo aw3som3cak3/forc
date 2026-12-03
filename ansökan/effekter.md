@@ -107,6 +107,16 @@ En fungerande FORC visar att kompetensverksamhet i världsklass är möjlig utan
 ### Legitima förväntningar kräver anställning
 Det går inte med gott samvete att kräva att en förälder städar upp efter en kväll, bär lådor eller stannar kvar när det behövs — det är att be om en tjänst. En anställd 16-åring kan få precis de uppgifterna som en del av jobbet. Personal normaliserar förväntningarna och gör verksamheten möjlig att driva utan att Erik antingen gör allt själv eller är beroende av andras välvilja.
 
+### Personal höjer grundnivån — och det är grundnivån som avgör
+Föreningar och initiativ dör sällan för att kompetensen inom kärnverksamheten saknas. De dör av tusen små saker: städningen funkar inte, material försvinner och ersätts inte, kommunikationen är ojämn, ordningen är dålig, nya besökare vet inte var de ska stå.
+
+Det är grundnivån som avgör vilka som stannar — inte de som redan är övertygade, utan:
+- **De tysta** — de som aldrig klagar men slutar komma om det inte känns bra nog
+- **De nya** — vars första intryck sätter tonen för om de kommer tillbaka
+- **De som behöver hjälp att komma igång** — som inte tar för sig men som hade blivit en av de mest engagerade
+
+Personal gör det möjligt att hålla den nivån konsekvent, inte bara de kvällar då Erik har energi till det.
+
 ### Resiliens mot frånvaro
 Med utbildade ungdomsledare och assistenter klarar verksamheten sjukdom, resor och oförutsedda händelser utan att stängas. Det skyddar relationerna till barn och familjer — det är den störst upplevda risken med ett enmansdrivet program.
 
