@@ -39,9 +39,11 @@
 - Inte hem, inte skola, inte träning — en plats med egna regler och eget tempo
 - Barn och unga behöver en plats som inte är optimerad för prestation eller omsorg
 
-**Vuxenkontakt utanför familj och skola**
+**Vuxenkontakt utanför familj och skola — inom rätt domän**
 - En vuxen (eller äldre ungdom) som känner barnet på dess egna villkor — inte som elev, inte som spelare
 - Någon som vet vad just det här barnet är intresserad av och varför det fastnar
+- För barnet vars föräldrar saknar intresse, förståelse eller möjlighet att vårda ett teknikintresse — erbjuder FORC vuxna som kan göra det: som förstår vad FLL är, kan hjälpa när roboten inte fungerar, och bekräftar att intresset är värt att ta på allvar
+- Det är inte allmän omsorg utan specifikt domänrelevant relation — barnet får se att det finns vuxna som delar och förstår det som barnet brinner för
 
 **Åldersöverskridande gemenskap**
 - 6-åringen och 17-åringen i samma rum — det händer knappt någon annanstans i ett barns vardag
