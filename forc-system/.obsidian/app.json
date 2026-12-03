@@ -6,5 +6,6 @@
   "templatesFolderPath": "prisma/templates",
   "showInlineTitle": true,
   "showRibbonButtons": true,
-  "useMarkdownLinks": false
+  "useMarkdownLinks": false,
+  "promptDelete": false
 }
