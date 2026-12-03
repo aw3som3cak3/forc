@@ -16,9 +16,12 @@
 - Om Teknikland lägger ner är närmaste alternativ Umeå, Falun eller Trondheim — 3–5 timmar enkel resa, och primärt för skolor, inte enskilda klubbar
 - Utan FORC stängs dörren till tävlingsnivå-teknik för barn i norra Jämtland — inte som en konsekvens av ointresse utan som en konsekvens av var de bor
 
-**Frivillig närvaro**
+**Frivillig närvaro — med faktiska siffror**
 - Skolan är obligatorisk. Idrottsklubben är träning mot ett mål. FORC är frivillig närvaro utan prestation som insats
-- Barn väljer att komma — det är i sig en signal och en effekt för inre motivation och välmående
+- **Höstterminen 2026: 24 unika barn deltog av ~40 elever på Kaxås skola — 60 % av skolan kom frivilligt**
+- Genomsnitt 9,7 barn per träff på 24 sammankomster, 233 deltagartillfällen totalt
+- Barn väljer aktivt att komma — det är inte self-selection ur ett stort upptagningsområde, det är penetration i närmiljön
+- Samma termin deltog laget i Skandinavisk final i First Lego League i Lund — tävlingsnivå i världsklass från en by utan postnummer
 
 **Tillhörighet utan sortering**
 - Idrottsklubben sorterar: laguttagning, speltid, rangordning. FORC sorterar inte
