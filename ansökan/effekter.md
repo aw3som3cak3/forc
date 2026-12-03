@@ -24,10 +24,13 @@
 - Barn väljer aktivt att komma — det är inte self-selection ur ett stort upptagningsområde, det är penetration i närmiljön
 - Samma termin deltog laget i Skandinavisk final i First Lego League i Lund — tävlingsnivå i världsklass från en by utan postnummer
 
-**Tillhörighet utan sortering**
+**Tillhörighet utan sortering — och utan åldersgräns för att börja**
 - Idrottsklubben sorterar: laguttagning, speltid, rangordning. FORC sorterar inte
 - Barnet som aldrig väljs till laget hör hemma här — som alternativ eller komplement
 - Ingen behöver vara bäst för att få vara med
+- **Strukturell stängning inom idrotten:** RF driver aktivt mot en elitpipeline — idrottsklubbarnas syfte är talangutveckling, inte bredd. Det innebär att det för den som är 14 år och vill börja med en ny idrott i praktiken inte finns någonstans att gå — systemet är byggt för de som var med från 6 års ålder
+- En 14-åring kan också byta idrottsidentitet för att man vill — men det är svårt socialt när identiteten är inbyggd i gruppen och sporten sedan barnsben
+- FORC har ingen sådan trappa och ingen inbyggd identitetskostnad för att börja sent — en 15-åring och en 8-åring kan börja samma dag
 
 **En plats för familjer att göra saker tillsammans**
 - Med avlönad personal som håller i aktiviteterna kan träffar utformas för att välkomna både barn *och* föräldrar — inte som åskådare utan som deltagare

@@ -43,6 +43,12 @@
 **Argument:** Myndigheten för ungdoms- och civilsamhällesfrågor ger ut återkommande rapporter om ungas livsvillkor i Sverige. Flera har fokuserat på glesbygd, tillgång till fritidsaktiviteter och geografisk ojämlikhet.  
 **Att söka:** mucf.se → publikationer → "Fokus" (serietitel). Sök specifikt efter rapporter om landsbygd/glesbygd.
 
+### RF:s elitpipeline och avhopp från idrotten
+**Status:** Bör sökas — RF:s egna strategidokument är primärkälla.  
+**Argument:** Riksidrottsförbundet driver aktivt mot talangutveckling och elitidrott som idrottsklubbars primära syfte. Det skapar en strukturell konsekvens: idrottsklubbar är inte designade för sena nybörjare eller för den som inte är på elitspåret. Avhopp från organiserad idrott är väldokumenterat i 12–15-årsåldern — och det finns inget alternativt system att hoppa till.  
+**Relevans för FORC:** FORC fyller ett gap som uppstår av design, inte av slump. Den 14-åring som lämnar, aldrig börjat, eller aldrig passade in i idrottssystemet har inget alternativ — FORC är ett av få ställen utan inbyggd elittrappa.  
+**Att söka:** RF:s strategi "Strategi 2025" och rapporter om avhopp från ungdomsidrotten. Riksidrottsförbundet.se → forskning och statistik.
+
 ### Folkhälsomyndigheten — fritid och psykisk hälsa
 **Status:** Bör sökas.  
 **Argument:** Sambandet mellan meningsfull fritid, tillhörighet och psykisk hälsa är väldokumenterat. Frivillig deltagande i strukturerade aktiviteter kopplas till bättre utfall.  
