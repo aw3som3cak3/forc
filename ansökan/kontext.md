@@ -76,6 +76,19 @@ Positionerna är avsiktligt designade för **hög omsättning** — det är inte
 
 ---
 
+## Strukturellt finansieringsgap
+
+Idrottsklubbar i Sverige finansieras delvis av ett systematiserat offentligt stöd: **LOK-bidraget** (Lokalt aktivitetsstöd), som betalas ut per aktivitetstillfälle med unga deltagare via Riksidrottsförbundet. Det kräver ingen ansökan per tillfälle — man registrerar närvaro och får pengar. Det är ett strukturellt stöd som normaliserar och stabiliserar föreningsidrotten.
+
+Det finns inget motsvarande system för verksamheter som FORC. Teknikklubbar, makerspaces och liknande faller utanför RF:s struktur och utanför LOK-bidragets räckvidd. Det innebär att:
+
+- Idrottsklubben kan planera sin verksamhet med ett grundstöd givet
+- FORC måste söka varje krona separat, varje år
+
+Det är inte ett tecken på att verksamheten är svagare eller mindre värdefull — det är ett tecken på att det offentliga stödsystemet är byggt kring en modell (tävlingsidrott via RF) som inte fångar alla former av meningsfull ungdomsverksamhet. Att stödja FORC är att kompensera för ett strukturellt gap, inte att rädda en dåligt driven förening.
+
+---
+
 ## Replikerbar modell
 
 FORC-modellen är inte unik för Kaxås. Den är principiellt replikerbar till andra byar i landet som delar samma förutsättningar:
