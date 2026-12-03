@@ -1,0 +1,108 @@
+# Tänkbara finansiärer
+
+**Senast uppdaterad:** 2026-12-03  
+**Fokus:** Team → Klubb-steget, ~95 000 kr/år personalbudget
+
+---
+
+## Prioritet 1 — Starka matchningar
+
+### Boverket — Verksamhetsutvecklingsbidrag till allmänna samlingslokaler
+**Webb:** boverket.se  
+**Deadline:** 31 augusti varje år. Beslut i december.  
+**Belopp:** 2025 fördelades 19,6 mkr till 20 projekt. Kan täcka hela kostnaden.  
+**Krav:** Kommunens yttrande måste bifogas. Föreningen ska ha en allmän samlingslokal som huvudverksamhet.
+
+**Varför FORC passar:** FORC är del av Bygdegårdsföreningen — som per definition är en allmän samlingslokal. Det är direkt eligibelt. Glesbygd med socioekonomiska utmaningar är explicit prioriterat.
+
+> ⚠️ Notera: Bygdegårdsföreningens styrelse måste sannolikt vara sökande, inte FORC direkt. Stäm av rollfördelningen.
+
+---
+
+### Allmänna arvsfonden
+**Webb:** arvsfonden.se  
+**Deadline:** Löpande, men handläggningstid 6–12 månader.  
+**Belopp:** 100 000–500 000+ kr, varierar med projektets storlek.  
+**Krav:** Måste vara ett *utvecklingsprojekt* — förbättrar eller förändrar något. Målgruppen (unga) ska delta i och ha inflytande över projektet.
+
+**Varför FORC passar:** Ungdomsutveckling i glesbygd med en ny modell. De unga medarbetarna som *designar och driver* verksamheten är precis det Arvsfonden vill se. Framing ska vara projektet, inte driften.
+
+> ⚠️ Driftsbidrag finansieras inte. Ansökan måste framas som att man *utvecklar och testar* Klubb-modellen, inte att man *driver* den.
+
+---
+
+## Prioritet 2 — Goda möjligheter
+
+### Länsstyrelsen Jämtland — Bygdemedel
+**Webb:** lansstyrelsen.se/jamtland  
+**Deadline:** Kontrollera lansstyrelsen.se/jamtland/stod-till-jordbruk-och-landsbygd/bygdemedel  
+**Belopp:** Troligen 20 000–100 000 kr.
+
+**Varför FORC passar:** Bygdemedel riktar sig explicit till bygdegårds- och hembygdsföreningar samt föreningar aktiva på landsbygd. FORC sitter i Bygdegårdsföreningen — direktträff.
+
+---
+
+### Region Jämtland Härjedalen — Landsbygdspotten
+**Webb:** regionjh.se  
+**Deadline:** 15 mars (bekräftat för 2025, troligen återkommande).  
+**Belopp:** 500 000 kr totalt per utlysning, delas på flera projekt.
+
+**Varför FORC passar:** Landsbygds- och näringslivsutveckling i glesbygd. Ungdomsarbetsplatser i Kaxås är ett starkt argument.
+
+> ⚠️ Region JH:s kulturbidrag täcker *inte* löner — Landsbygdspotten är rätt spår, inte kulturbidrag.
+
+---
+
+### Swedbanks Ägarstiftelse Jämtland
+**Webb:** Kontakta Swedbank Jämtland direkt.  
+**Belopp:** 3 mkr fördelades totalt 2025. Enskilda projekt troligen 50 000–200 000 kr.  
+**Fokusområden:** Ungas ekonomi, ungas jobb, lokal identitet, lokal utveckling.
+
+**Varför FORC passar:** "Ungas jobb" och "lokal identitet" passar de unga medarbetarna och FORC som ankarpunkt i Kaxås.
+
+---
+
+### Leader (Jämtland/Krokom)
+**Webb:** Hittades ej med säkerhet — bekräfta via jordbruksverket.se/leader vilken LAG-grupp som täcker Krokom.  
+**Belopp:** EU-medel, kan vara 100 000–500 000 kr för landsbygdsutvecklingsprojekt.
+
+**Varför FORC passar:** EU-finansierat landsbygdsprogram, FORC i glesbygd. Stark konceptuell match.
+
+> ⚠️ Kräver ofta medfinansiering (50 %) från annan källa. Kombineras bra med Arvsfonden eller Boverket.
+
+---
+
+## Prioritet 3 — Lägre belopp eller osäker process
+
+### Krokoms kommun — Föreningsbidrag
+**Webb:** krokom.se → kultur och fritid  
+**Belopp:** Troligen 10 000–50 000 kr.  
+**Kontakt:** Kultur- och fritidskontoret, Krokoms kommun.
+
+Lokalbidrag för föreningshyrda lokaler finns bekräftat. Ungdomsbidrag och föreningsbidrag — kontakta direkt för aktuella regler.
+
+---
+
+### MUCF — Projektbidrag
+**Webb:** mucf.se/bidrag  
+**Belopp:** Varierar med utlysning. 2025 fördelades 14 mkr till 20 organisationer.
+
+Utlysningar öppnar löpande för specifika insatser. Organisationsbidrag kräver rikstäckande struktur och är inte relevant nu. Bevaka projektbidrag.
+
+---
+
+## Avskrivna
+
+| Finansiär | Skäl |
+|-----------|------|
+| RF-SISU Jämtland-Härjedalen | Kräver anslutning till specialidrottsförbund — inte relevant |
+| Region JH Kulturbidrag | Täcker inte löner/arvoden |
+
+---
+
+## Nästa steg
+
+- [ ] Bekräfta Leader-gruppen för Krokom via jordbruksverket.se
+- [ ] Stäm av med Bygdegårdsföreningens styrelse om Boverket-ansökan (vem söker?)
+- [ ] Hämta Arvsfonden-blankett och läs kriterierna för utvecklingsprojekt
+- [ ] Kontakta Länsstyrelsen Jämtland om Bygdemedel — enklaste ingångspunkten
