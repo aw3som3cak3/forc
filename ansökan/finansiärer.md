@@ -31,6 +31,24 @@
 
 ---
 
+### Postkodlotteriets Stiftelse — Grannskapsinitiativet
+**Webb:** postkodlotterietsstiftelse.se/sok-stod/ansok/  
+**Belopp:** 20 000–60 000 kr. Täcker 50–100 % av projektkostnaden.  
+**Deadline:** Löpande, hela året. Rekommendera ansökan minst 6 veckor före start.  
+**Återkoppling:** 2–4 veckor.
+
+**Varför FORC passar:** Passar ett **nytt, gratis, offentligt event** öppet för alla i området — t.ex. Pinewood Derby-dag, öppen robotdag eller liknande. ”Grannskap” kan vara en by eller landsbygdsområde.
+
+> ⚠️ Passar **inte** för löpande verksamhet eller aktiviteter för enbart medlemmar. Varje event behöver vara nytt — max ett bidrag per organisation per år.
+
+---
+
+### Postkodlotteriets Stiftelse — Starkare Tillsammans (utlysning)
+**Deadline: 15 januari 2027**  
+Aktuell utlysning om demokratiskt handlingskraft. Kolla om FORC:s community-aspekt passar. Läs utlysningssidan innan ansökan.
+
+---
+
 ## Prioritet 2 — Goda möjligheter
 
 ### Länsstyrelsen Jämtland — Bygdemedel
