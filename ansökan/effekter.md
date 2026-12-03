@@ -9,6 +9,11 @@
 
 > *Arbetsversion — bullettlista för vidare bearbetning inför specifika ansökningar*
 
+**Barn kan ta sig dit och hem på egen hand**
+- FORC ligger i byn — barnen kan cykla eller gå dit utan att en förälder behöver skjutsa
+- Det är inte en trivialitet: det innebär att barnet kan delta spontant, att närvaron inte är beroende av en förälders tid och vilja, och att FORC är genuint tillgänglig i vardagen
+- I stad är detta svårt att ta för givet; i Kaxås är det möjligt och det är en av FORC:s strukturella fördelar som lokal verksamhet
+
 **Utan FORC finns inget alternativ**
 - Ett barn i Kaxås som är intresserat av teknik har ingenting utan FORC — det finns inget jämförbart inom rimligt avstånd
 - Barn kan inte ta sig 90 km på egen hand; en timmes körning vardera väg är inte rimligt för en återkommande aktivitet
@@ -98,6 +103,9 @@ En fungerande FORC visar att kompetensverksamhet i världsklass är möjlig utan
 ---
 
 ## För FORC som organisation
+
+### Legitima förväntningar kräver anställning
+Det går inte med gott samvete att kräva att en förälder städar upp efter en kväll, bär lådor eller stannar kvar när det behövs — det är att be om en tjänst. En anställd 16-åring kan få precis de uppgifterna som en del av jobbet. Personal normaliserar förväntningarna och gör verksamheten möjlig att driva utan att Erik antingen gör allt själv eller är beroende av andras välvilja.
 
 ### Resiliens mot frånvaro
 Med utbildade ungdomsledare och assistenter klarar verksamheten sjukdom, resor och oförutsedda händelser utan att stängas. Det skyddar relationerna till barn och familjer — det är den störst upplevda risken med ett enmansdrivet program.
