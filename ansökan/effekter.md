@@ -29,6 +29,12 @@
 - Barnet som aldrig väljs till laget hör hemma här — som alternativ eller komplement
 - Ingen behöver vara bäst för att få vara med
 
+**En plats för familjer att göra saker tillsammans**
+- Med avlönad personal som håller i aktiviteterna kan träffar utformas för att välkomna både barn *och* föräldrar — inte som åskådare utan som deltagare
+- En förälder som aldrig byggt en robot kan göra det bredvid sitt barn; det är en annan typ av relation än att skjutsa och hämta
+- I glesbygd är gemensamma aktiviteter utanför hemmet sällsynta — FORC kan bli den platsen
+- Det är ett mål som kräver personal: utan avlönade ledare faller ansvaret på Erik och det fungerar inte för alla typer av träffar
+
 **Tredje rum**
 - Inte hem, inte skola, inte träning — en plats med egna regler och eget tempo
 - Barn och unga behöver en plats som inte är optimerad för prestation eller omsorg
