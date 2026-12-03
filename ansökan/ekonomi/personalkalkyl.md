@@ -11,7 +11,9 @@
 | Roll | Antal | Ålder | Timmar/vecka |
 |------|-------|-------|-------------|
 | Myndig ungdomsledare (pivot) | 1 | 18–20 år | 12 h |
-| Ungdomsassistent | 2 | 15–17 år | 4 h/person |
+| Ungdomsassistent | 1 | 15–18 år | 4 h |
+
+*En assistent per tillfälle. Rekommenderat att rekrytera 2 för täckning, men bara 1 på schema åt gången.*
 
 **Timmarnas fördelning — pivot (12 h/vecka):**
 - 2 drop-in-eftermiddagar × 3 h = 6 h
@@ -43,7 +45,7 @@
 | Semesterersättning (+12 %) | 90 × 1,12 | 101 |
 | Arbetsgivaravgift (+31,42 %) ² | 101 × 1,3142 | **133** |
 
-2 pers × 4 h × 133 kr × 38 veckor = **40 432 kr/år**
+1 pers × 4 h × 133 kr × 38 veckor = **20 216 kr/år**
 
 ---
 
@@ -52,10 +54,10 @@
 | Post | Kr/år |
 |------|-------|
 | Myndig ungdomsledare (1 pers) | 70 224 |
-| Ungdomsassistenter (2 pers) | 40 432 |
-| **Totalt** | **~111 000** |
+| Ungdomsassistent (1 pers) | 20 216 |
+| **Totalt** | **~90 000** |
 
-Avrundad budget att ansöka om: **115 000 kr/år** (inkl. marginal)
+Avrundad budget att ansöka om: **95 000 kr/år** (inkl. marginal)
 
 ---
 
