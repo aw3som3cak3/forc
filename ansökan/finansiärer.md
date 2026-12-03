@@ -91,6 +91,42 @@ Utlysningar öppnar löpande för specifika insatser. Organisationsbidrag kräve
 
 ---
 
+## Lokala och kommersiella aktörer
+
+### Länsförsäkringar Jämtland — Sponsring
+**Webb:** lansforsakringar.se/jamtland → Om oss → Samhällsengagemang → Sponsring  
+**Belopp:** Upp till 30 000 kr. Beror på antal aktiva medlemmar, verksamhetstyp och geografi.  
+**Fokus:** Barn och unga, psykisk hälsa.
+
+**Varför FORC passar:** Barn och ungdomsverksamhet i glesbygd. God match.
+
+> ⚠️ Krav: Ledare som arbetar med barn behöver utdrag ur belastningsregistret. Föreningen ska följa RF:s riktlinjer för barnverksamhet. Stäm av att FORC uppfyller detta — påverkar även roller i Prisma (R-010, assistenter).
+
+---
+
+### Jämtkraft — Gräsrotssponsring
+**Webb:** jamtkraft.se/om-oss/vilka-ar-jamtkraft/sponsring/  
+**Belopp:** Upp till 10 000 kr per ansökan.  
+**Fokus:** Idéer, aktiviteter och projekt som bygger engagemang i lokalsamhället. Formulär på deras site.
+
+---
+
+### Jämtkraft — Större partnerskap
+**Kontakt:** kommunikation@jamtkraft.se  
+Sponsorskap inom idrott, kultur och samhällsengagemang. Belopp och process via direkt kontakt.
+
+---
+
+### Rotary / Lions Östersund
+Typiskt 5 000–20 000 kr till lokala ungdomsprojekt. Ingen webbansökan — kräver lokal kontakt. Fråga i nätverket om det finns en ingång.
+
+---
+
+### Mittuniversitetet
+Inte en finansiär men möjlig **samarbetspartner**: studentprojekt, forskning kring landsbygdsutveckling eller pedagogik. Annan typ av relation än bidrag.
+
+---
+
 ## Avskrivna
 
 | Finansiär | Skäl |
