@@ -43,12 +43,6 @@
 
 ---
 
-### Postkodlotteriets Stiftelse — Starkare Tillsammans (utlysning)
-**Deadline: 15 januari 2027**  
-Aktuell utlysning om demokratiskt handlingskraft. Kolla om FORC:s community-aspekt passar. Läs utlysningssidan innan ansökan.
-
----
-
 ## Prioritet 2 — Goda möjligheter
 
 ### Länsstyrelsen Jämtland — Bygdemedel
@@ -169,6 +163,7 @@ Länsstyrelsen Jämtland har en sökbar databas över **alla** stiftelser med J�
 |-----------|------|
 | RF-SISU Jämtland-Härjedalen | Kräver anslutning till specialidrottsförbund — inte relevant |
 | Region JH Kulturbidrag | Täcker inte löner/arvoden |
+| Postkodlotteriet — Starkare Tillsammans | Min 1,5 mkr, demokrati/desinformationstema, exkluderar enpopulärsprojekt |
 
 ---
 
