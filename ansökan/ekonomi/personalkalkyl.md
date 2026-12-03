@@ -13,7 +13,7 @@
 | Myndig ungdomsledare (pivot) | 1 | 18–20 år | 12 h |
 | Ungdomsassistent | 1 | 15–18 år | 4 h |
 
-*En assistent per tillfälle. Rekommenderat att rekrytera 2 för täckning, men bara 1 på schema åt gången.*
+*Schema: 1 pivot + 1 assistent per tillfälle. Rekommenderat att rekrytera 2 myndiga och 2 assistenter för täckning vid sjukdom/frånvaro — budgeten påverkas inte av antalet rekryterade, bara av schemalagda timmar.*
 
 **Timmarnas fördelning — pivot (12 h/vecka):**
 - 2 drop-in-eftermiddagar × 3 h = 6 h
