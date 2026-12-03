@@ -7,20 +7,40 @@
 
 ## För barn och unga deltagare
 
-### En plats dit man väljer att gå
-Skolan är obligatorisk. Idrottsklubben är träning mot ett mål. FORC är frivillig närvaro utan prestation som insats. Barn väljer att vara här — inte för att de måste. Det är sällsynt och i sig en effekt för välmående och inre motivation.
+> *Arbetsversion — bullettlista för vidare bearbetning inför specifika ansökningar*
 
-### Tillhörighet utan sortering
-Idrottsklubben sorterar. FORC sorterar inte. Barnet som aldrig blir laguttagd men vet hur man programmerar i Python eller bygger en vinnande Pinewood Derby-bil hör hemma här — som komplement till idrotten eller som alternativ.
+**Utan FORC finns inget alternativ**
+- Ett barn i Kaxås som är intresserat av teknik har ingenting utan FORC — det finns inget jämförbart inom rimligt avstånd
+- Barn kan inte ta sig 90 km på egen hand; en timmes körning vardera väg är inte rimligt för en återkommande aktivitet
+- FLL är den enda teknikaktivitet på tävlingsnivå i regionen — och ekosystemet fragmenteras aktivt: aldrig samma organisation med två gånger i rad utöver Trångsviken, Teknikland under press från FLL:s formatförändringar
+- Om Teknikland lägger ner är närmaste alternativ Umeå, Falun eller Trondheim — 3–5 timmar enkel resa, och primärt för skolor, inte enskilda klubbar
+- Utan FORC stängs dörren till tävlingsnivå-teknik för barn i norra Jämtland — inte som en konsekvens av ointresse utan som en konsekvens av var de bor
 
-### Vuxenkontakt utanför familj och skola
-En vuxen (eller äldre ungdom) som känner barnet på dess egna villkor — inte som elev, inte som spelare, inte som syskon. Någon som vet att just det här barnet gillar att löda men hatar när roboten tappar greppet. Den relationen räknas.
+**Frivillig närvaro**
+- Skolan är obligatorisk. Idrottsklubben är träning mot ett mål. FORC är frivillig närvaro utan prestation som insats
+- Barn väljer att komma — det är i sig en signal och en effekt för inre motivation och välmående
 
-### Åldersöverskridande gemenskap
-Barn 6, barn 12 och ungdom 17 är i samma rum. Det händer knappt någon annanstans i ett barns vardag i dag. Det skapar mentorskap och sociala mönster som skolan inte kan ge.
+**Tillhörighet utan sortering**
+- Idrottsklubben sorterar: laguttagning, speltid, rangordning. FORC sorterar inte
+- Barnet som aldrig väljs till laget hör hemma här — som alternativ eller komplement
+- Ingen behöver vara bäst för att få vara med
 
-### Teknisk identitet i glesbygd
-"Jag är med i FLL-laget i Kaxås" är identitetsskapande på samma sätt som att spela i en stadsklubb — men tillgänglig utan att flytta. FORC jämnar ut ett strukturellt ojämlikhetsproblem: tillgång till tävlingsnivå-verksamhet inom teknik och skapande har hittills krävt stads-adress.
+**Tredje rum**
+- Inte hem, inte skola, inte träning — en plats med egna regler och eget tempo
+- Barn och unga behöver en plats som inte är optimerad för prestation eller omsorg
+
+**Vuxenkontakt utanför familj och skola**
+- En vuxen (eller äldre ungdom) som känner barnet på dess egna villkor — inte som elev, inte som spelare
+- Någon som vet vad just det här barnet är intresserad av och varför det fastnar
+
+**Åldersöverskridande gemenskap**
+- 6-åringen och 17-åringen i samma rum — det händer knappt någon annanstans i ett barns vardag
+- Naturligt mentorskap uppstår utan att det behöver konstrueras
+
+**Teknisk identitet och självbild i glesbygd**
+- "Jag är med i FLL-laget i Kaxås" är identitetsskapande på samma sätt som att spela i en stadsklubb — men tillgängligt utan att flytta
+- Tillgång till tävlingsnivå-verksamhet inom teknik har hittills krävt stads-adress; FORC jämnar ut den ojämlikheten
+- Barn kan bygga en självbild som skapare och problemlösare redan i glesbygd
 
 ---
 
@@ -37,6 +57,15 @@ Modellen är avsiktligt lagd i steg:
 - 15–18 år: assistent, lär sig arbete med barn och teknik
 - 18–20 år: ungdomsledare, tar ansvar för personal och verksamhet
 - Rätt person kan bli kvar och växa vidare när FORC växer
+
+### 4 positioner — inte 4 jobb
+Positionerna är designade för hög omsättning. Det innebär att det totala antalet unga som får arbetslivserfarenhet via FORC är väsentligt större än 4 — många ungdomar passerar igenom systemet under åren.
+
+### Personalpool för hela byn
+Rekryterade ungdomar är en resurs som även byalag, vägföreningar, skidbacken och andra lokala organisationer kan nyttja vid evenemang och behov. FORC skapar inte bara sin egen personalpool — det skapar en delad infrastruktur för hela Kaxås-området.
+
+### Modellen är replikerbar
+Vad FORC bygger i Kaxås fungerar principiellt i vilken by som helst med ett lokalt föreningsliv som kan bära strukturen. En finansiär som stödjer FORC stödjer framtagandet av en modell — inte bara en verksamhet.
 
 ---
 
