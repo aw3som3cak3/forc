@@ -1,9 +1,9 @@
 # Ansökningsplan — Region JH Landsbygdspotten
 
-**Deadline:** 15 mars (återkommande, bekräftat för 2025)  
-**Belopp att söka:** ~95 000 kr (täcker personalkostnad ett år)  
-**Total pott:** 500 000 kr, delas på flera projekt — realistiskt att få 50–150 000 kr  
-**Status:** Ej påbörjad  
+**Deadline:** ⚠️ 15 mars 2026 var senaste kända period — **ingen bekräftad 2027-period ännu**. Ring Gunilla Gisslén (gunilla.gisslen@regionjh.se, 063-14 65 47) för att bekräfta.  
+**Belopp att söka:** ~50–150 000 kr (Region JH finansierar max 50% av projektkostnad — medfinansiering krävs)  
+**Total pott:** Okänt för 2027  
+**Status:** Ej påbörjad — avvaktar bekräftelse av 2027-period  
 
 ---
 
@@ -62,16 +62,16 @@ Barnen är effekten. Ungdomarnas arbetsplatser är projektet.
 
 | Datum | Aktivitet |
 |-------|-----------|
-| **15 mars 2027** | Deadline — ansökan inskickad |
-| 1 mars | Sista genomläsning och korrektur |
-| 15 feb | Komplett utkast klart, intern granskning |
-| 1 feb | Alla bilagor samlade, budget bekräftad |
-| 20 jan | Utkast projektbeskrivning klar |
-| **15 jan** | Utlysningen öppnar (troligen) — bekräfta på regionjh.se |
-| **Januari** | Uppföljningskontakt med handläggaren efter juluppehåll |
-| **December 2026** | Första kontakt med Region JH — presentera idén muntligt |
+| Datum | Aktivitet |
+|-------|-----------|
+| **December 2026** | ⚠️ Ring Gunilla Gisslén — bekräfta om 2027-period finns och när deadline är |
+| Januari 2027 | Uppföljning efter juluppehåll om ej svar i december |
+| Datum TBD | Utlysning öppnar — bekräftas av Gunilla |
+| Datum TBD - 3 v | Komplett utkast klart |
+| Datum TBD - 1 v | Sista genomläsning |
+| **Datum TBD** | Deadline inskickning |
 
-> ⚠️ Kontakta Region JH **i december** innan juluppehållet. Det ger tid att justera framing om handläggaren har synpunkter på om projektet passar Landsbygdspotten.
+> ⚠️ **Deadlinen 15 mars som vi tidigare planerat gällde 2026 och är passerad.** Hela tidslinjen ovan är villkorad av att Gunilla Gisslén bekräftar att en 2027-period finns. Ring henne i december.
 
 ---
 
@@ -79,7 +79,7 @@ Barnen är effekten. Ungdomarnas arbetsplatser är projektet.
 
 1. **Stäm av vem som söker** — Bygdegårdsföreningen eller FORC? Fråga styrelsen. Region JH kan ha krav på juridisk person och organisationsform.
 
-2. **Bekräfta att utlysningen öppnar** — regionjh.se → stöd och bidrag → landsbygdsutveckling. Deadline 15 mars är bekräftad för 2025 men behöver verifieras för 2027.
+2. **Bekräfta att 2027-period finns** — ring Gunilla Gisslén (gunilla.gisslen@regionjh.se, 063-14 65 47). Deadline 15 mars gällde 2026 och är passerad. Ingen bekräftad 2027-period hittad online.
 
 3. **Kontakta handläggare** — Ring, presentera projektet kort och fråga om det passar Landsbygdspotten. Fråga explicit: "Är ungdomsarbetsplatser i glesbygd något ni prioriterar?" Handläggare är ofta hjälpsamma och ger indikation i förväg.
 
@@ -103,9 +103,9 @@ Barnen är effekten. Ungdomarnas arbetsplatser är projektet.
 
 ## Kontaktväg
 
-**Webb:** regionjh.se → Stöd, bidrag och tillstånd → Näringsliv och landsbygd → Landsbygdspotten  
-**Telefon:** Växeln Region JH: 063-14 75 00 — be om handläggare för Landsbygdspotten  
-**Mail:** Hämta direkt från webben när utlysningen är aktiv
+**Webb:** regionjh.se → Utveckling & finansiering → Stöd & finansiering → Projektstöd → Landsbygdspotten  
+**Handläggare:** Gunilla Gisslén — gunilla.gisslen@regionjh.se, 063-14 65 47  
+**Växel Region JH:** 063-14 75 00
 
 **Vad du säger när du ringer:**
 > *"Jag driver FORC — Kaxås Flyg- och Robotcenter, en teknik- och robotikverksamhet för barn och unga i Kaxås, Krokom. Vi vill söka Landsbygdspotten för att finansiera de första anställningarna för unga i byn — 15–20-åringar som håller i verksamheten. Passar det in på vad ni prioriterar i Landsbygdspotten?"*

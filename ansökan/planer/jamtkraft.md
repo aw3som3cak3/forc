@@ -1,15 +1,20 @@
-# Ansökningsplan — Jämtkraft
+# Sponsringsplan — Jämtkraft
+
+> ⚠️ **Verifierat 2026-12-03:** Jämtkraft är INTE en bidragsgivare. De skriver explicit: *"Vi jobbar inte med rena bidrag, gåvor eller donationer."* Detta är ett sponsringsärende — kommersiell motprestation krävs alltid.
 
 **Två spår:** Gräsrotssponsring (upp till 10 000 kr) + eventuellt partnerskap  
 **Status:** Ej påbörjad  
-**Rekommendation:** Starta med gräsrotsansökan. Skicka partnerskapsmail parallellt men formulera dem som separata relationer.
+**Rekommendation:** Starta med gräsrotsansökan. Skicka partnerskapsmail parallellt men formulera dem som separata relationer.  
+**Prioritet Krokom:** Bekräftat att Krokom är en av prioriterade kommunerna ✅
 
 ---
 
 ## Spår 1 — Gräsrotssponsring (upp till 10 000 kr)
 
 **Webb:** jamtkraft.se/om-oss/vilka-ar-jamtkraft/sponsring/  
-**Process:** Formulär på deras site. Löpande.  
+**Process:** Formulär på deras site. **Två perioder per år** — inte löpande.  
+**Period 1 (sommar):** Ansökan 1 mars–30 april, besked 15 maj  
+**Period 2 (vinter):** Ansökan 1 aug–30 sep, besked 15 okt  
 **Fokus:** Idéer, aktiviteter och projekt som bygger engagemang i lokalsamhället.
 
 ### Vad vi söker för
@@ -62,8 +67,9 @@ Exempel på inledning:
 
 | Åtgärd | När | Vem |
 |--------|-----|-----|
-| Skicka gräsrotsansökan via formulär | Januari 2027 | Erik |
-| Skicka partnerskapsmail till kommunikation@jamtkraft.se | Januari 2027 | Erik |
+| Formulera motprestation FORC kan erbjuda | December 2026 | Erik |
+| Skicka gräsrotsansökan via formulär | 1–30 mars 2027 (sommarperioden) | Erik |
+| Skicka partnerskapsmail till kommunikation@jamtkraft.se | Mars 2027 | Erik |
 | Uppföljning gräsrotsansökan om ej svar | +3 veckor | Erik |
 | Uppföljning partnerskapsmail om ej svar | +2 veckor | Erik |
 
@@ -73,6 +79,7 @@ Skicka dem med några dagars mellanrum — de ska inte se ut som samma kontakt.
 
 ## Nästa steg
 
-- [ ] Hitta formuläret på jamtkraft.se/sponsring och fyll i det
-- [ ] Skriv partnerskap-mailet (200 ord, konkret, med närvarodata)
-- [ ] Bestäm om gräsrotsansökan knyts till material (löpande) eller ett specifikt event
+- [ ] **Formulera motprestation** — vad kan FORC erbjuda Jämtkraft? (synlighet, namnangivelse, association med ungdomsverksamhet, berättelse för deras kommunikation)
+- [ ] Bestäm om gräsrotsansökan knyts till material eller ett specifikt event
+- [ ] Skicka gräsrotsansökan via formulär på jamtkraft.se/sponsring **under 1 mars–30 april** (nästa fönster)
+- [ ] Skriv partnerskap-mailet till kommunikation@jamtkraft.se (200 ord, konkret, med närvarodata)

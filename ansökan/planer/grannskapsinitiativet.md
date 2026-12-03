@@ -3,10 +3,12 @@
 **Datum:** 2026-12-03  
 **Status:** Utkast  
 **Finansiär:** Postkodlotteriets Stiftelse — Grannskapsinitiativet  
-**Belopp:** 20 000–60 000 kr (täcker 50–100 % av evenemangskostnaden)  
+**Belopp:** 20 000–60 000 kr (täcker minimum 50 %, kan täcka 100 % — egen insats krävs ej)  
 **Deadline:** Löpande — ansökan minst 6 veckor före evenemangets start  
 **Återkoppling:** 2–4 veckor  
-**Begränsning:** Max ett bidrag per organisation och år
+**Begränsning:** Max ett bidrag per organisation och kalenderår (baserat på avtalsdatum) ✅ verifierat  
+
+> **Verifierat 2026-12-03:** Arvoden tillåtna ✅. By på landsbygd räknas som grannskap ✅. "Nytt event" inkluderar vidareutvecklad aktivitet som lockar nya deltagare — men om ett event körts tidigare behövs tydlig vidareutveckling. ⚠️ **Öppen fråga:** om lön till anställd personal (ej arvoде) täcks — fråga grannskap@postkodlotterietsstiftelse.se innan ansökan.
 
 ---
 
@@ -110,9 +112,10 @@ Baserat på Grannskapsinitiativets krav:
 
 ## Konkreta nästa steg
 
-1. **Bestäm datum** — mars eller april 2027. Kontrollera mot skollov och andra lokala aktiviteter.
-2. **Undersök spår** — kan vi hyra ett Pinewood Derby-spår? Alternativt: bygge av eget spår (kräver trä-och-metall-kapacitet, men är en engångsinvestering).
-3. **Skicka ansökan** — senast 6 veckor före valt datum. Formulär på postkodlotterietsstiftelse.se.
-4. **Marknadsför parallellt** — evenemanget ska vara öppet för hela grannskapet, inte bara FORC:s befintliga familjer.
+1. **⚠️ Fråga om lönekostnader** — maila grannskap@postkodlotterietsstiftelse.se: *"Täcker bidraget lön till projektanställd personal som arrangerar evenemanget, eller enbart arvoden?"*
+2. **Bestäm datum** — mars eller april 2027. Kontrollera mot skollov och lokala aktiviteter.
+3. **Undersök spår** — hyra eller bygga eget Pinewood Derby-spår.
+4. **Skicka ansökan** — senast 6 veckor före valt datum via formulär på postkodlotterietsstiftelse.se.
+5. **Marknadsför parallellt** — evenemanget ska vara öppet för hela grannskapet, inte bara FORC:s befintliga familjer.
 
 > Detta är den snabbaste vägen till finansiering i FORC:s ansökningsportfölj. Kort handläggningstid, litet belopp, löpande ansökan. Prioritera.

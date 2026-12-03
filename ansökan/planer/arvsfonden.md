@@ -2,7 +2,7 @@
 
 **Senast uppdaterad:** 2026-12-03  
 **Belopp att söka:** 200 000–400 000 kr (2 år)  
-**Handläggningstid:** 6–12 månader  
+**Handläggningstid:** 5–8 månader (verifierat 2026-12-03)  
 **Deadline:** Löpande — sikta på inlämning senast **mars 2027** för att ha pengar på plats till hösten 2027
 
 ---
@@ -98,7 +98,7 @@ Arvsfonden prioriterar: barn och unga som målgrupp, ny och innovativ metod, ung
 
 ## Vad som måste göras innan ansökan kan skickas
 
-1. **Stäm av med Bygdegårdsföreningens styrelse** — de är förmodligen den formella sökanden (FORC är en del av dem). Stäm av vem som skriver under och vem som är projektägare.
+1. **⚠️ Kritisk blockerare — juridisk form:** Arvsfonden kräver att sökanden är en ideell förening med egna stadgar, styrelse och organisationsnummer. Om FORC saknar eget org-nummer måste Bygdegårdsföreningen söka. Stäm av detta *först* — det avgör vem som skriver under och äger projektet. Fråga Arvsfonden direkt: info@arvsfonden.se, 08-700 08 00.
 
 2. **Engagera ungdomar i projektdesignen** — Arvsfonden kontrollerar om målgruppen haft inflytande. Det räcker inte att skriva att de "ska" ha det — de bör vara med när projektet formas. Praktiskt: håll 1–2 möten med potentiella unga medarbetare där de får forma delar av hur Klubb-modellen ska fungera.
 
@@ -124,6 +124,8 @@ Arvsfonden prioriterar: barn och unga som målgrupp, ny och innovativ metod, ung
 ---
 
 ## Budgetram att arbeta utifrån
+
+**Verifierat 2026-12-03:** Lönekostnader täcks ✅ för personal som arbetar direkt i projektet. Bikostnader godkänns upp till 42%. Inget minimibelopp. Arvsfonden bidrar med 50 000 kr/år för obligatorisk revision. Tre kriterier måste *alla* uppfyllas: **Utvecklande, Delaktighet, Överlevnad.**
 
 Arvsfonden finansierar typiskt 100 000–500 000 kr. För 2 år:
 
