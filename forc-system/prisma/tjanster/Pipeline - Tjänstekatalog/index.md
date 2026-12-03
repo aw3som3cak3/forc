@@ -12,3 +12,4 @@ Tjänster under design eller planering. Aktiva tjänster finns i [[../Tjänsteka
 |--------|-----|
 | [[Stödtjänster/index\|Stödtjänster]] | Service Design |
 | [[CoWork/index\|CoWork]] | Service Design |
+| [[Flygning/index\|Flygning]] | Service Design |
