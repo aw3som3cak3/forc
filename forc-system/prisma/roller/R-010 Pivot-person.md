@@ -21,6 +21,8 @@ tags: [roll, operativ, vakant, kritisk, fas-1]
 
 **Krav:** Myndig (18+), anställd via [[../legalt/index|Bygdegårdsföreningen]], belastningsregister.
 
+**Belastningsregister:** Utdrag begärs av personen själv via polisen.se → "Kontroll av egen person". Utdraget visas för verksamhetsansvarig och förstörs därefter — förvaras aldrig i pärm eller digitalt. Se [[../processer/FORC-P-016 Belastningsregisterkontroll]].
+
 **Blockerar:**
 - [[../tjanster/FORC-TJ-010 Drop-in]]
 - [[../tjanster/FORC-TJ-012 Skolbesök]]
