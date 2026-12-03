@@ -12,14 +12,14 @@
 | Sammankomster | 24 |
 | Deltagartillfällen totalt | 233 |
 | Unika barn | 24 |
-| Snitt per träff | 9,7 |
+| Snitt per träff | 9,7 (inkl. åldersavgränsade Challanger-pass) |
 | Unika deltagare 7–25 år (bidragsunderlag) | 17 |
 | Elever på Kaxås skola (Skolverket) | ~40 |
 | **Andel av skolan som deltagit** | **~60 %** |
 
 Samma termin: deltagande i Skandinavisk final i First Lego League i Lund.
 
-Åldersspann: 6–12 år. Två avdelningar — Challanger (FLL-laget, 9 barn, 146 tillfällen) och Explorer (bredare, 15 barn, 87 tillfällen).
+Åldersspann: 6–12 år. Två avdelningar — Challanger (FLL-laget, 9 barn, 146 tillfällen) och Explorer (bredare, 15 barn, 87 tillfällen). STEAM-team-träffarna, öppna för alla åldrar, låg konsekvent på 14–17 deltagare per tillfälle.
 
 ---
 

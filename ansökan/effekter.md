@@ -19,7 +19,8 @@
 **Frivillig närvaro — med faktiska siffror**
 - Skolan är obligatorisk. Idrottsklubben är träning mot ett mål. FORC är frivillig närvaro utan prestation som insats
 - **Höstterminen 2026: 24 unika barn deltog av ~40 elever på Kaxås skola — 60 % av skolan kom frivilligt**
-- Genomsnitt 9,7 barn per träff på 24 sammankomster, 233 deltagartillfällen totalt
+- Genomsnitt 9,7 barn per träff på 24 sammankomster, 233 deltagartillfällen totalt — snittet inkluderar åldersavgränsade eftermiddagar (Challanger, mellanstadiet) som avsiktligt begränsar antalet
+- STEAM-team-träffarna, öppna för alla, låg konsekvent på 14–17 deltagare per träff
 - Barn väljer aktivt att komma — det är inte self-selection ur ett stort upptagningsområde, det är penetration i närmiljön
 - Samma termin deltog laget i Skandinavisk final i First Lego League i Lund — tävlingsnivå i världsklass från en by utan postnummer
 
