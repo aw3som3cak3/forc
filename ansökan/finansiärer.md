@@ -127,6 +127,24 @@ Inte en finansiär men möjlig **samarbetspartner**: studentprojekt, forskning k
 
 ---
 
+### Handelsbanken — Stiftelser (165 st)
+**Webb:** handelsbanken.se/ansokstipendium  
+**Kontakt:** stiftelser.filantropi@handelsbanken.se, tfn 010-187 17 10 (tisdag/torsdag 10–11)  
+**Ansökningsfönster:** Varierar per stiftelse — exempel 1 dec–28 feb och 1 aug–31 okt.
+
+Handelsbanken förvaltar 165 stiftelser med olika ändamål. Flera har barn- och ungdomsverksamhet som ändamål. Ingen Jämtland-specifik regionalstiftelse bekräftad — kontakta stiftelsegruppen och fråga vilka stiftelser som täcker Jämtland/Krokom med rätt ändamål.
+
+---
+
+### Länsstyrelsens stiftelsedatabas — Jämtland
+**Webb:** lansstyrelsen.se/jamtland → Stipendier  
+
+Länsstyrelsen Jämtland har en sökbar databas över **alla** stiftelser med Jämtland som verksamhetsområde — inklusive sparbank-stiftelser som inte syns i generella sökningar. Sannolikt den effektivaste vägen att hitta ytterligare lokala stiftelser med barn/ungdom som ändamål.
+
+> ✅ Prioritera att söka igenom databasen — ett genomsök ger troligen 5–10 ytterligare potentiella finansiärer.
+
+---
+
 ## Avskrivna
 
 | Finansiär | Skäl |
