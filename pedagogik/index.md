@@ -161,6 +161,14 @@ Det räcker inte att säga att barn lär sig av att göra saker. Lärande i tekn
 
 ---
 
+## Beslut och alternativ
+
+De pedagogiska valen i detta dokument är aktiva beslut med övervägda alternativ. Varje beslut finns dokumenterat i en separat fil med kontext, alternativ och skäl — format som lämpar sig för att ge till externa granskare, agenter och potentiella samarbetspartners.
+
+> Se: [beslut/DECISIONS.md](beslut/DECISIONS.md)
+
+---
+
 ## Pedagogikens relevans för ansökningsarbetet
 
 Att FORC har en pedagogik är inte bara akademiskt intressant — det är ett ansökningsargument. Arvsfonden och liknande finansiärer finansierar *utvecklingsprojekt*, inte drift. En verksamhet som kan artikulera sin pedagogiska hållning är en verksamhet som testar och dokumenterar något — inte bara kör på.
