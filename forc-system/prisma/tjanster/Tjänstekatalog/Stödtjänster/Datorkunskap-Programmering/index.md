@@ -10,3 +10,4 @@ tags: [stöd, programmering, katalog]
 |--------|--------|
 | [[Hello world partnership\|Hello world partnership]] | ✅ Aktiv |
 | [[CodeCombat\|CodeCombat]] | ✅ Aktiv |
+| [[Celerant\|Celerant]] | 🔧 Under utveckling |

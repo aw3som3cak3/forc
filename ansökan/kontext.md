@@ -87,6 +87,20 @@ Det finns inget motsvarande system för verksamheter som FORC. Teknikklubbar, ma
 
 Det är inte ett tecken på att verksamheten är svagare eller mindre värdefull — det är ett tecken på att det offentliga stödsystemet är byggt kring en modell (tävlingsidrott via RF) som inte fångar alla former av meningsfull ungdomsverksamhet. Att stödja FORC är att kompensera för ett strukturellt gap, inte att rädda en dåligt driven förening.
 
+### Moment 22 — alla systemspår stängs
+
+Gapet är inte begränsat till LOK-bidraget. Det är ett strukturellt problem som upprepas i varje befintligt finansieringssystem:
+
+**Studieförbund (ABF, Studiefrämjandet m.fl.)** ger stöd per studietimme till studiecirklar — men kräver minimum 13 år. FORC:s primära målgrupp är 6–12 år. Stödet betalas dessutom inte ut som pengar utan som lokal och material. Teknikverksamhet för yngre barn faller systematiskt utanför.
+
+**Sverok** är riksförbundet för spelkultur och ger ett LOK-liknande stöd till sina klubbar — men på 40 kr per ungdomsmedlem och år. Med 17 registrerade deltagare innebär det ~700 kr i bidrag. Robotik och FLL nämns inte i Sveroks verksamhetsbeskrivning — det är oklart om det ens är eligibelt.
+
+**RF och specialidrottsförbunden** kräver anslutning till ett erkänt idrottsförbund. Det finns inget teknik- eller robotikförbund i RF-strukturen.
+
+**Konsekvensen är ett moment 22:** Det finns inga systematiska bidragssystem för teknikverksamhet för barn under 13 år utanför RF-strukturen — och det finns heller ingen tillräcklig massa av sådan verksamhet för att systemet ska ha skapat ett spår. FORC måste söka varje krona separat, varje år, via projektbidrag och stiftelser — inte för att verksamheten är svag, utan för att kategorin saknar hemvist i det offentliga systemet.
+
+Det långsiktiga svaret är att bygga tillräcklig massa — via en replikerbar modell och fler instanser runt om i landet — för att argumentera för ett nytt systematiskt spår. Så skapades Sverok, bokcirklarna och scoutrörelsen: inte genom att hitta en finansiär, utan genom att bygga en rörelse som systemet inte kunde ignorera.
+
 ---
 
 ## Replikerbar modell
