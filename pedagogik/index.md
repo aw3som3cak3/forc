@@ -1,4 +1,4 @@
-# FORC:s pedagogiska grund
+# FORC:s pedagogiska hållning
 
 **Datum:** 2026-12-04  
 **Status:** Arbetsversion — kärnidéerna är satta, detaljer utvecklas
@@ -73,7 +73,7 @@ Konsekvensen syns i siffrorna: 60 % av Kaxås skola valde frivilligt att komma u
 
 ---
 
-## Pillar 3: Två vuxenroller — pedagogen och amatörmästaren
+## Pillar 4: Två vuxenroller — pedagogen och amatörmästaren
 
 Vuxna i FORC har inte en roll — de har två, och det är viktigt att hålla dem isär.
 
@@ -85,11 +85,13 @@ Det liknar lärlingssystemets mästare — men behöver inte vara en mästare. D
 
 Det här är vad barn med teknikintresserade föräldrar får gratis, varje dag, utan att det kallas pedagogik. FORC skapar det medvetet för barnet vars hem inte erbjuder det.
 
+Den praktiska formen är *gemensam problemlösning*: den vuxne och barnet arbetar med samma utmaning — inte varsitt parallella projekt vid samma bord. Parallellt arbete kräver i praktiken två separata aktivitetsspår och fungerar i bästa fall i verksamhetens passiva delar. I kärnformen håller den vuxne sin problemlösningsprocess synlig, tänker högt, stöter mot samma hinder som barnet — men **barnens händer gör arbetet**. Den vuxnes lust och engagemang är motorn; barnets hantverk är poängen. Om de vuxna har tråkigt är det ett konstruktionsfel, inte ett personval.
+
 > **Teoretiskt stöd:** Jean Rhodes (naturliga mentorer — domänrelevanta vuxenrelationer har stark och långvarig effekt), Lave & Wenger (legitim perifer deltagande — lärlingen lär sig genom att vara med och göra, inte genom undervisning), Collins, Brown & Newman (kognitiv lärlingsutbildning — att göra det egna tänkandet synligt), Vygotsky (ZPD — vad barnet kan göra med stöd blir vad det kan göra ensam).
 
 ---
 
-## Pillar 4: Individuell progression och kollektiv intelligens — inte antingen/eller
+## Pillar 5: Individuell progression och kollektiv intelligens — inte antingen/eller
 
 Skolan lever i en paradox: den är individualistisk på fel sätt och kollektiv på fel sätt.
 
@@ -109,13 +111,33 @@ Den blandade åldersspannet förstärker detta ytterligare: en grupp med 6-årin
 
 ---
 
-## Pillar 5: Gemenskapen är förutsättningen, inte biprodukten
+## Pillar 6: Gemenskapen är förutsättningen, inte biprodukten
 
 FLL-tävlingen är inte bara en teknikövning — den är ett socialt projekt. Laget tränar, argumenterar, misslyckas och firar tillsammans. Den 15-åring som hjälper en 8-åring förstår sin egen kunskap bättre av att förklara den. Den 8-åringen ser att det finns en väg framåt.
 
 Robert Putnam visade att den civila infrastrukturen — platser där människor möts kring gemensamma intressen — är avgörande för tillit, hälsa och delaktighet. Ray Oldenburg visade att det tredje rummet — inte hem, inte skola, men en öppen plats med egna regler — är sällsynt och nödvändigt.
 
 FORC är detta tredje rum för teknikintresserade barn i Kaxås. Gemenskapen är inte ett trevligt sidoeffekt av teknikaktiviteterna — den *är* aktiviteten.
+
+---
+
+## Tre sorters lärande — varför en lokal krävs
+
+Det räcker inte att säga att barn lär sig av att göra saker. Lärande i teknisk verksamhet är inte homogent — det är tre fundamentalt olika sorter, och det avgör vad som *faktiskt* kräver en lokal och vad som kan ske på distans.
+
+| Sort | Exempel | Vem dömer | Kräver lokal? |
+|---|---|---|---|
+| **Symboliskt** | Räkna, läsa kod, känna igen komponenter | **Maskinen** — skalbart och objektivt | Nej — kan ske hemma i en app |
+| **Konceptuellt** | Förstå seriekrets, utväxling, halvera ett problem | **Verkligheten** — bygget fungerar eller inte | Ja, men ingen expert behöver bedöma |
+| **Kroppsligt** | Löda, mäta, använda verktyg rätt | **Människan** — kräver att någon tittar | Ja, och kräver en vuxen med domänkompetens |
+
+**Det symboliska kan distribueras — det kroppsliga kan inte.** Det är detta som bestämmer Celerants roll i systemet: appen äger det symboliska lagret (matematik, läsning, kodkonstruktioner) och befrias lokalen från att undervisa i det som lika gärna kan ske hemma — och frigör mötestiden för det som *faktiskt* kräver fysisk närvaro.
+
+**Konceptuellt lärande kräver utrustning men inte en domare.** Roboten kör rakt eller inte. Bron håller eller rasar. Verkligheten avgör — och det innebär att majoriteten av grunderna i verksamheten kan stödjas av en vuxen som inte är teknisk expert, bara av en som finns i rummet och kan ställa rätt frågor.
+
+**Det kroppsliga är verksamhetens existensberättigande.** Det är vad som inte kan digitaliseras bort och vad som skiljer ett center från en app. Lödning, precisionsmätning, hantering av farliga verktyg — det kräver en människa som ser och kan säga "så här."
+
+> Det är också svaret på varför 60 % av Kaxås skola valde att komma: det finns saker att göra där som inte kan göras hemma, och vuxna i rummet som kan se dem göra det.
 
 ---
 
